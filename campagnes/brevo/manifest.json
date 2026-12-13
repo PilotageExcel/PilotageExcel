@@ -1,0 +1,2144 @@
+[
+ {
+  "semaine": 2,
+  "jour": 1,
+  "name": "CR S02 J1 – Étude n°021",
+  "subject": "Vous payez vos fournisseurs en 10 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s02_j1.html"
+ },
+ {
+  "semaine": 2,
+  "jour": 2,
+  "name": "CR S02 J2 – Étude n°022",
+  "subject": "À quel prix vendre pour garder 35 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s02_j2.html"
+ },
+ {
+  "semaine": 2,
+  "jour": 3,
+  "name": "CR S02 J3 – Étude n°023",
+  "subject": "Combien rapporte une heure de travail ? Ici, 40,0 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s02_j3.html"
+ },
+ {
+  "semaine": 2,
+  "jour": 4,
+  "name": "CR S02 J4 – Étude n°024",
+  "subject": "Une remise de 20 % qui coûte 3 640 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s02_j4.html"
+ },
+ {
+  "semaine": 2,
+  "jour": 5,
+  "name": "CR S02 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s02_j5.html"
+ },
+ {
+  "semaine": 2,
+  "jour": 6,
+  "name": "CR S02 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s02_j6.html"
+ },
+ {
+  "semaine": 3,
+  "jour": 1,
+  "name": "CR S03 J1 – Étude n°025",
+  "subject": "17 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s03_j1.html"
+ },
+ {
+  "semaine": 3,
+  "jour": 2,
+  "name": "CR S03 J2 – Étude n°026",
+  "subject": "1 970 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s03_j2.html"
+ },
+ {
+  "semaine": 3,
+  "jour": 3,
+  "name": "CR S03 J3 – Étude n°027",
+  "subject": "Des ventes correctes… et un compte à −520 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s03_j3.html"
+ },
+ {
+  "semaine": 3,
+  "jour": 4,
+  "name": "CR S03 J4 – Étude n°028",
+  "subject": "400 articles dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s03_j4.html"
+ },
+ {
+  "semaine": 3,
+  "jour": 5,
+  "name": "CR S03 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s03_j5.html"
+ },
+ {
+  "semaine": 3,
+  "jour": 6,
+  "name": "CR S03 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s03_j6.html"
+ },
+ {
+  "semaine": 4,
+  "jour": 1,
+  "name": "CR S04 J1 – Étude n°029",
+  "subject": "40 400 € de chiffre d'affaires… et −1 212 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s04_j1.html"
+ },
+ {
+  "semaine": 4,
+  "jour": 2,
+  "name": "CR S04 J2 – Étude n°030",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s04_j2.html"
+ },
+ {
+  "semaine": 4,
+  "jour": 3,
+  "name": "CR S04 J3 – Étude n°031",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 5 200 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s04_j3.html"
+ },
+ {
+  "semaine": 4,
+  "jour": 4,
+  "name": "CR S04 J4 – Étude n°032",
+  "subject": "8 505 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s04_j4.html"
+ },
+ {
+  "semaine": 4,
+  "jour": 5,
+  "name": "CR S04 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s04_j5.html"
+ },
+ {
+  "semaine": 4,
+  "jour": 6,
+  "name": "CR S04 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s04_j6.html"
+ },
+ {
+  "semaine": 5,
+  "jour": 1,
+  "name": "CR S05 J1 – Étude n°033",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s05_j1.html"
+ },
+ {
+  "semaine": 5,
+  "jour": 2,
+  "name": "CR S05 J2 – Étude n°034",
+  "subject": "Vous payez vos fournisseurs en 11 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s05_j2.html"
+ },
+ {
+  "semaine": 5,
+  "jour": 3,
+  "name": "CR S05 J3 – Étude n°035",
+  "subject": "À quel prix vendre pour garder 40 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s05_j3.html"
+ },
+ {
+  "semaine": 5,
+  "jour": 4,
+  "name": "CR S05 J4 – Étude n°036",
+  "subject": "Combien rapporte une heure de travail ? Ici, 66,4 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s05_j4.html"
+ },
+ {
+  "semaine": 5,
+  "jour": 5,
+  "name": "CR S05 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s05_j5.html"
+ },
+ {
+  "semaine": 5,
+  "jour": 6,
+  "name": "CR S05 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s05_j6.html"
+ },
+ {
+  "semaine": 6,
+  "jour": 1,
+  "name": "CR S06 J1 – Étude n°037",
+  "subject": "Une remise de 10 % qui coûte 1 035 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s06_j1.html"
+ },
+ {
+  "semaine": 6,
+  "jour": 2,
+  "name": "CR S06 J2 – Étude n°038",
+  "subject": "9 500 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s06_j2.html"
+ },
+ {
+  "semaine": 6,
+  "jour": 3,
+  "name": "CR S06 J3 – Étude n°039",
+  "subject": "2 340 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s06_j3.html"
+ },
+ {
+  "semaine": 6,
+  "jour": 4,
+  "name": "CR S06 J4 – Étude n°040",
+  "subject": "Des ventes correctes… et un compte à −1 030 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s06_j4.html"
+ },
+ {
+  "semaine": 6,
+  "jour": 5,
+  "name": "CR S06 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s06_j5.html"
+ },
+ {
+  "semaine": 6,
+  "jour": 6,
+  "name": "CR S06 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s06_j6.html"
+ },
+ {
+  "semaine": 7,
+  "jour": 1,
+  "name": "CR S07 J1 – Étude n°041",
+  "subject": "680 interventions dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s07_j1.html"
+ },
+ {
+  "semaine": 7,
+  "jour": 2,
+  "name": "CR S07 J2 – Étude n°042",
+  "subject": "27 800 € de chiffre d'affaires… et −834 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s07_j2.html"
+ },
+ {
+  "semaine": 7,
+  "jour": 3,
+  "name": "CR S07 J3 – Étude n°043",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s07_j3.html"
+ },
+ {
+  "semaine": 7,
+  "jour": 4,
+  "name": "CR S07 J4 – Étude n°044",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 3 420 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s07_j4.html"
+ },
+ {
+  "semaine": 7,
+  "jour": 5,
+  "name": "CR S07 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s07_j5.html"
+ },
+ {
+  "semaine": 7,
+  "jour": 6,
+  "name": "CR S07 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s07_j6.html"
+ },
+ {
+  "semaine": 8,
+  "jour": 1,
+  "name": "CR S08 J1 – Étude n°045",
+  "subject": "7 920 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s08_j1.html"
+ },
+ {
+  "semaine": 8,
+  "jour": 2,
+  "name": "CR S08 J2 – Étude n°046",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s08_j2.html"
+ },
+ {
+  "semaine": 8,
+  "jour": 3,
+  "name": "CR S08 J3 – Étude n°047",
+  "subject": "Vous payez vos fournisseurs en 19 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s08_j3.html"
+ },
+ {
+  "semaine": 8,
+  "jour": 4,
+  "name": "CR S08 J4 – Étude n°048",
+  "subject": "À quel prix vendre pour garder 45 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s08_j4.html"
+ },
+ {
+  "semaine": 8,
+  "jour": 5,
+  "name": "CR S08 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s08_j5.html"
+ },
+ {
+  "semaine": 8,
+  "jour": 6,
+  "name": "CR S08 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s08_j6.html"
+ },
+ {
+  "semaine": 9,
+  "jour": 1,
+  "name": "CR S09 J1 – Étude n°049",
+  "subject": "Combien rapporte une heure de travail ? Ici, 61,8 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s09_j1.html"
+ },
+ {
+  "semaine": 9,
+  "jour": 2,
+  "name": "CR S09 J2 – Étude n°050",
+  "subject": "Une remise de 15 % qui coûte 1 500 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s09_j2.html"
+ },
+ {
+  "semaine": 9,
+  "jour": 3,
+  "name": "CR S09 J3 – Étude n°051",
+  "subject": "15 500 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s09_j3.html"
+ },
+ {
+  "semaine": 9,
+  "jour": 4,
+  "name": "CR S09 J4 – Étude n°052",
+  "subject": "2 710 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s09_j4.html"
+ },
+ {
+  "semaine": 9,
+  "jour": 5,
+  "name": "CR S09 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s09_j5.html"
+ },
+ {
+  "semaine": 9,
+  "jour": 6,
+  "name": "CR S09 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s09_j6.html"
+ },
+ {
+  "semaine": 10,
+  "jour": 1,
+  "name": "CR S10 J1 – Étude n°053",
+  "subject": "Des ventes correctes… et un compte à −690 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s10_j1.html"
+ },
+ {
+  "semaine": 10,
+  "jour": 2,
+  "name": "CR S10 J2 – Étude n°054",
+  "subject": "960 réparations dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s10_j2.html"
+ },
+ {
+  "semaine": 10,
+  "jour": 3,
+  "name": "CR S10 J3 – Étude n°055",
+  "subject": "33 200 € de chiffre d'affaires… et −996 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s10_j3.html"
+ },
+ {
+  "semaine": 10,
+  "jour": 4,
+  "name": "CR S10 J4 – Étude n°056",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s10_j4.html"
+ },
+ {
+  "semaine": 10,
+  "jour": 5,
+  "name": "CR S10 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s10_j5.html"
+ },
+ {
+  "semaine": 10,
+  "jour": 6,
+  "name": "CR S10 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s10_j6.html"
+ },
+ {
+  "semaine": 11,
+  "jour": 1,
+  "name": "CR S11 J1 – Étude n°057",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 1 640 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s11_j1.html"
+ },
+ {
+  "semaine": 11,
+  "jour": 2,
+  "name": "CR S11 J2 – Étude n°058",
+  "subject": "7 125 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s11_j2.html"
+ },
+ {
+  "semaine": 11,
+  "jour": 3,
+  "name": "CR S11 J3 – Étude n°059",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s11_j3.html"
+ },
+ {
+  "semaine": 11,
+  "jour": 4,
+  "name": "CR S11 J4 – Étude n°060",
+  "subject": "Vous payez vos fournisseurs en 18 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s11_j4.html"
+ },
+ {
+  "semaine": 11,
+  "jour": 5,
+  "name": "CR S11 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s11_j5.html"
+ },
+ {
+  "semaine": 11,
+  "jour": 6,
+  "name": "CR S11 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s11_j6.html"
+ },
+ {
+  "semaine": 12,
+  "jour": 1,
+  "name": "CR S12 J1 – Étude n°061",
+  "subject": "À quel prix vendre pour garder 30 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s12_j1.html"
+ },
+ {
+  "semaine": 12,
+  "jour": 2,
+  "name": "CR S12 J2 – Étude n°062",
+  "subject": "Combien rapporte une heure de travail ? Ici, 53,3 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s12_j2.html"
+ },
+ {
+  "semaine": 12,
+  "jour": 3,
+  "name": "CR S12 J3 – Étude n°063",
+  "subject": "Une remise de 20 % qui coûte 4 180 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s12_j3.html"
+ },
+ {
+  "semaine": 12,
+  "jour": 4,
+  "name": "CR S12 J4 – Étude n°064",
+  "subject": "8 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s12_j4.html"
+ },
+ {
+  "semaine": 12,
+  "jour": 5,
+  "name": "CR S12 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s12_j5.html"
+ },
+ {
+  "semaine": 12,
+  "jour": 6,
+  "name": "CR S12 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s12_j6.html"
+ },
+ {
+  "semaine": 13,
+  "jour": 1,
+  "name": "CR S13 J1 – Étude n°065",
+  "subject": "3 080 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s13_j1.html"
+ },
+ {
+  "semaine": 13,
+  "jour": 2,
+  "name": "CR S13 J2 – Étude n°066",
+  "subject": "Des ventes correctes… et un compte à −350 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s13_j2.html"
+ },
+ {
+  "semaine": 13,
+  "jour": 3,
+  "name": "CR S13 J3 – Étude n°067",
+  "subject": "610 interventions dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s13_j3.html"
+ },
+ {
+  "semaine": 13,
+  "jour": 4,
+  "name": "CR S13 J4 – Étude n°068",
+  "subject": "38 600 € de chiffre d'affaires… et −1 158 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s13_j4.html"
+ },
+ {
+  "semaine": 13,
+  "jour": 5,
+  "name": "CR S13 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s13_j5.html"
+ },
+ {
+  "semaine": 13,
+  "jour": 6,
+  "name": "CR S13 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s13_j6.html"
+ },
+ {
+  "semaine": 14,
+  "jour": 1,
+  "name": "CR S14 J1 – Étude n°069",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s14_j1.html"
+ },
+ {
+  "semaine": 14,
+  "jour": 2,
+  "name": "CR S14 J2 – Étude n°070",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 3 460 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s14_j2.html"
+ },
+ {
+  "semaine": 14,
+  "jour": 3,
+  "name": "CR S14 J3 – Étude n°071",
+  "subject": "6 120 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s14_j3.html"
+ },
+ {
+  "semaine": 14,
+  "jour": 4,
+  "name": "CR S14 J4 – Étude n°072",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s14_j4.html"
+ },
+ {
+  "semaine": 14,
+  "jour": 5,
+  "name": "CR S14 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s14_j5.html"
+ },
+ {
+  "semaine": 14,
+  "jour": 6,
+  "name": "CR S14 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s14_j6.html"
+ },
+ {
+  "semaine": 15,
+  "jour": 1,
+  "name": "CR S15 J1 – Étude n°073",
+  "subject": "Vous payez vos fournisseurs en 14 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s15_j1.html"
+ },
+ {
+  "semaine": 15,
+  "jour": 2,
+  "name": "CR S15 J2 – Étude n°074",
+  "subject": "À quel prix vendre pour garder 35 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s15_j2.html"
+ },
+ {
+  "semaine": 15,
+  "jour": 3,
+  "name": "CR S15 J3 – Étude n°075",
+  "subject": "Combien rapporte une heure de travail ? Ici, 45,9 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s15_j3.html"
+ },
+ {
+  "semaine": 15,
+  "jour": 4,
+  "name": "CR S15 J4 – Étude n°076",
+  "subject": "Une remise de 10 % qui coûte 2 100 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s15_j4.html"
+ },
+ {
+  "semaine": 15,
+  "jour": 5,
+  "name": "CR S15 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s15_j5.html"
+ },
+ {
+  "semaine": 15,
+  "jour": 6,
+  "name": "CR S15 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s15_j6.html"
+ },
+ {
+  "semaine": 16,
+  "jour": 1,
+  "name": "CR S16 J1 – Étude n°077",
+  "subject": "14 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s16_j1.html"
+ },
+ {
+  "semaine": 16,
+  "jour": 2,
+  "name": "CR S16 J2 – Étude n°078",
+  "subject": "3 450 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s16_j2.html"
+ },
+ {
+  "semaine": 16,
+  "jour": 3,
+  "name": "CR S16 J3 – Étude n°079",
+  "subject": "Des ventes correctes… et un compte à −860 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s16_j3.html"
+ },
+ {
+  "semaine": 16,
+  "jour": 4,
+  "name": "CR S16 J4 – Étude n°080",
+  "subject": "890 réparations dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s16_j4.html"
+ },
+ {
+  "semaine": 16,
+  "jour": 5,
+  "name": "CR S16 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s16_j5.html"
+ },
+ {
+  "semaine": 16,
+  "jour": 6,
+  "name": "CR S16 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s16_j6.html"
+ },
+ {
+  "semaine": 17,
+  "jour": 1,
+  "name": "CR S17 J1 – Étude n°081",
+  "subject": "26 000 € de chiffre d'affaires… et −780 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s17_j1.html"
+ },
+ {
+  "semaine": 17,
+  "jour": 2,
+  "name": "CR S17 J2 – Étude n°082",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s17_j2.html"
+ },
+ {
+  "semaine": 17,
+  "jour": 3,
+  "name": "CR S17 J3 – Étude n°083",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 1 680 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s17_j3.html"
+ },
+ {
+  "semaine": 17,
+  "jour": 4,
+  "name": "CR S17 J4 – Étude n°084",
+  "subject": "16 350 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s17_j4.html"
+ },
+ {
+  "semaine": 17,
+  "jour": 5,
+  "name": "CR S17 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s17_j5.html"
+ },
+ {
+  "semaine": 17,
+  "jour": 6,
+  "name": "CR S17 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s17_j6.html"
+ },
+ {
+  "semaine": 18,
+  "jour": 1,
+  "name": "CR S18 J1 – Étude n°085",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s18_j1.html"
+ },
+ {
+  "semaine": 18,
+  "jour": 2,
+  "name": "CR S18 J2 – Étude n°086",
+  "subject": "Vous payez vos fournisseurs en 14 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s18_j2.html"
+ },
+ {
+  "semaine": 18,
+  "jour": 3,
+  "name": "CR S18 J3 – Étude n°087",
+  "subject": "À quel prix vendre pour garder 40 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s18_j3.html"
+ },
+ {
+  "semaine": 18,
+  "jour": 4,
+  "name": "CR S18 J4 – Étude n°088",
+  "subject": "Combien rapporte une heure de travail ? Ici, 43,5 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s18_j4.html"
+ },
+ {
+  "semaine": 18,
+  "jour": 5,
+  "name": "CR S18 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s18_j5.html"
+ },
+ {
+  "semaine": 18,
+  "jour": 6,
+  "name": "CR S18 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s18_j6.html"
+ },
+ {
+  "semaine": 19,
+  "jour": 1,
+  "name": "CR S19 J1 – Étude n°089",
+  "subject": "Une remise de 15 % qui coûte 3 120 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s19_j1.html"
+ },
+ {
+  "semaine": 19,
+  "jour": 2,
+  "name": "CR S19 J2 – Étude n°090",
+  "subject": "20 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s19_j2.html"
+ },
+ {
+  "semaine": 19,
+  "jour": 3,
+  "name": "CR S19 J3 – Étude n°091",
+  "subject": "1 600 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s19_j3.html"
+ },
+ {
+  "semaine": 19,
+  "jour": 4,
+  "name": "CR S19 J4 – Étude n°092",
+  "subject": "Des ventes correctes… et un compte à −520 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s19_j4.html"
+ },
+ {
+  "semaine": 19,
+  "jour": 5,
+  "name": "CR S19 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s19_j5.html"
+ },
+ {
+  "semaine": 19,
+  "jour": 6,
+  "name": "CR S19 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s19_j6.html"
+ },
+ {
+  "semaine": 20,
+  "jour": 1,
+  "name": "CR S20 J1 – Étude n°093",
+  "subject": "540 commandes dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s20_j1.html"
+ },
+ {
+  "semaine": 20,
+  "jour": 2,
+  "name": "CR S20 J2 – Étude n°094",
+  "subject": "31 400 € de chiffre d'affaires… et −942 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s20_j2.html"
+ },
+ {
+  "semaine": 20,
+  "jour": 3,
+  "name": "CR S20 J3 – Étude n°095",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s20_j3.html"
+ },
+ {
+  "semaine": 20,
+  "jour": 4,
+  "name": "CR S20 J4 – Étude n°096",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 3 500 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s20_j4.html"
+ },
+ {
+  "semaine": 20,
+  "jour": 5,
+  "name": "CR S20 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s20_j5.html"
+ },
+ {
+  "semaine": 20,
+  "jour": 6,
+  "name": "CR S20 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s20_j6.html"
+ },
+ {
+  "semaine": 21,
+  "jour": 1,
+  "name": "CR S21 J1 – Étude n°097",
+  "subject": "4 320 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s21_j1.html"
+ },
+ {
+  "semaine": 21,
+  "jour": 2,
+  "name": "CR S21 J2 – Étude n°098",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s21_j2.html"
+ },
+ {
+  "semaine": 21,
+  "jour": 3,
+  "name": "CR S21 J3 – Étude n°099",
+  "subject": "Vous payez vos fournisseurs en 15 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s21_j3.html"
+ },
+ {
+  "semaine": 21,
+  "jour": 4,
+  "name": "CR S21 J4 – Étude n°100",
+  "subject": "À quel prix vendre pour garder 45 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s21_j4.html"
+ },
+ {
+  "semaine": 21,
+  "jour": 5,
+  "name": "CR S21 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s21_j5.html"
+ },
+ {
+  "semaine": 21,
+  "jour": 6,
+  "name": "CR S21 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s21_j6.html"
+ },
+ {
+  "semaine": 22,
+  "jour": 1,
+  "name": "CR S22 J1 – Étude n°101",
+  "subject": "Combien rapporte une heure de travail ? Ici, 35,0 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s22_j1.html"
+ },
+ {
+  "semaine": 22,
+  "jour": 2,
+  "name": "CR S22 J2 – Étude n°102",
+  "subject": "Une remise de 20 % qui coûte 4 060 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s22_j2.html"
+ },
+ {
+  "semaine": 22,
+  "jour": 3,
+  "name": "CR S22 J3 – Étude n°103",
+  "subject": "12 500 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s22_j3.html"
+ },
+ {
+  "semaine": 22,
+  "jour": 4,
+  "name": "CR S22 J4 – Étude n°104",
+  "subject": "1 970 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s22_j4.html"
+ },
+ {
+  "semaine": 22,
+  "jour": 5,
+  "name": "CR S22 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s22_j5.html"
+ },
+ {
+  "semaine": 22,
+  "jour": 6,
+  "name": "CR S22 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s22_j6.html"
+ },
+ {
+  "semaine": 23,
+  "jour": 1,
+  "name": "CR S23 J1 – Étude n°105",
+  "subject": "Des ventes correctes… et un compte à −1 030 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s23_j1.html"
+ },
+ {
+  "semaine": 23,
+  "jour": 2,
+  "name": "CR S23 J2 – Étude n°106",
+  "subject": "820 missions dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s23_j2.html"
+ },
+ {
+  "semaine": 23,
+  "jour": 3,
+  "name": "CR S23 J3 – Étude n°107",
+  "subject": "36 800 € de chiffre d'affaires… et −1 104 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s23_j3.html"
+ },
+ {
+  "semaine": 23,
+  "jour": 4,
+  "name": "CR S23 J4 – Étude n°108",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s23_j4.html"
+ },
+ {
+  "semaine": 23,
+  "jour": 5,
+  "name": "CR S23 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s23_j5.html"
+ },
+ {
+  "semaine": 23,
+  "jour": 6,
+  "name": "CR S23 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s23_j6.html"
+ },
+ {
+  "semaine": 24,
+  "jour": 1,
+  "name": "CR S24 J1 – Étude n°109",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 4 300 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s24_j1.html"
+ },
+ {
+  "semaine": 24,
+  "jour": 2,
+  "name": "CR S24 J2 – Étude n°110",
+  "subject": "4 680 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s24_j2.html"
+ },
+ {
+  "semaine": 24,
+  "jour": 3,
+  "name": "CR S24 J3 – Étude n°111",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s24_j3.html"
+ },
+ {
+  "semaine": 24,
+  "jour": 4,
+  "name": "CR S24 J4 – Étude n°112",
+  "subject": "Vous payez vos fournisseurs en 10 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s24_j4.html"
+ },
+ {
+  "semaine": 24,
+  "jour": 5,
+  "name": "CR S24 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s24_j5.html"
+ },
+ {
+  "semaine": 24,
+  "jour": 6,
+  "name": "CR S24 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s24_j6.html"
+ },
+ {
+  "semaine": 25,
+  "jour": 1,
+  "name": "CR S25 J1 – Étude n°113",
+  "subject": "À quel prix vendre pour garder 30 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s25_j1.html"
+ },
+ {
+  "semaine": 25,
+  "jour": 2,
+  "name": "CR S25 J2 – Étude n°114",
+  "subject": "Combien rapporte une heure de travail ? Ici, 65,3 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s25_j2.html"
+ },
+ {
+  "semaine": 25,
+  "jour": 3,
+  "name": "CR S25 J3 – Étude n°115",
+  "subject": "Une remise de 10 % qui coûte 1 170 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s25_j3.html"
+ },
+ {
+  "semaine": 25,
+  "jour": 4,
+  "name": "CR S25 J4 – Étude n°116",
+  "subject": "18 500 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s25_j4.html"
+ },
+ {
+  "semaine": 25,
+  "jour": 5,
+  "name": "CR S25 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s25_j5.html"
+ },
+ {
+  "semaine": 25,
+  "jour": 6,
+  "name": "CR S25 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s25_j6.html"
+ },
+ {
+  "semaine": 26,
+  "jour": 1,
+  "name": "CR S26 J1 – Étude n°117",
+  "subject": "2 340 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s26_j1.html"
+ },
+ {
+  "semaine": 26,
+  "jour": 2,
+  "name": "CR S26 J2 – Étude n°118",
+  "subject": "Des ventes correctes… et un compte à −690 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s26_j2.html"
+ },
+ {
+  "semaine": 26,
+  "jour": 3,
+  "name": "CR S26 J3 – Étude n°119",
+  "subject": "470 commandes dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s26_j3.html"
+ },
+ {
+  "semaine": 26,
+  "jour": 4,
+  "name": "CR S26 J4 – Étude n°120",
+  "subject": "42 200 € de chiffre d'affaires… et −1 266 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s26_j4.html"
+ },
+ {
+  "semaine": 26,
+  "jour": 5,
+  "name": "CR S26 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s26_j5.html"
+ },
+ {
+  "semaine": 26,
+  "jour": 6,
+  "name": "CR S26 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s26_j6.html"
+ },
+ {
+  "semaine": 27,
+  "jour": 1,
+  "name": "CR S27 J1 – Étude n°121",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s27_j1.html"
+ },
+ {
+  "semaine": 27,
+  "jour": 2,
+  "name": "CR S27 J2 – Étude n°122",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 2 520 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s27_j2.html"
+ },
+ {
+  "semaine": 27,
+  "jour": 3,
+  "name": "CR S27 J3 – Étude n°123",
+  "subject": "4 830 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s27_j3.html"
+ },
+ {
+  "semaine": 27,
+  "jour": 4,
+  "name": "CR S27 J4 – Étude n°124",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s27_j4.html"
+ },
+ {
+  "semaine": 27,
+  "jour": 5,
+  "name": "CR S27 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s27_j5.html"
+ },
+ {
+  "semaine": 27,
+  "jour": 6,
+  "name": "CR S27 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s27_j6.html"
+ },
+ {
+  "semaine": 28,
+  "jour": 1,
+  "name": "CR S28 J1 – Étude n°125",
+  "subject": "Vous payez vos fournisseurs en 11 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s28_j1.html"
+ },
+ {
+  "semaine": 28,
+  "jour": 2,
+  "name": "CR S28 J2 – Étude n°126",
+  "subject": "À quel prix vendre pour garder 35 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s28_j2.html"
+ },
+ {
+  "semaine": 28,
+  "jour": 3,
+  "name": "CR S28 J3 – Étude n°127",
+  "subject": "Combien rapporte une heure de travail ? Ici, 27,0 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s28_j3.html"
+ },
+ {
+  "semaine": 28,
+  "jour": 4,
+  "name": "CR S28 J4 – Étude n°128",
+  "subject": "Une remise de 15 % qui coûte 1 725 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s28_j4.html"
+ },
+ {
+  "semaine": 28,
+  "jour": 5,
+  "name": "CR S28 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s28_j5.html"
+ },
+ {
+  "semaine": 28,
+  "jour": 6,
+  "name": "CR S28 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s28_j6.html"
+ },
+ {
+  "semaine": 29,
+  "jour": 1,
+  "name": "CR S29 J1 – Étude n°129",
+  "subject": "11 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s29_j1.html"
+ },
+ {
+  "semaine": 29,
+  "jour": 2,
+  "name": "CR S29 J2 – Étude n°130",
+  "subject": "2 710 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s29_j2.html"
+ },
+ {
+  "semaine": 29,
+  "jour": 3,
+  "name": "CR S29 J3 – Étude n°131",
+  "subject": "Des ventes correctes… et un compte à −350 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s29_j3.html"
+ },
+ {
+  "semaine": 29,
+  "jour": 4,
+  "name": "CR S29 J4 – Étude n°132",
+  "subject": "750 missions dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s29_j4.html"
+ },
+ {
+  "semaine": 29,
+  "jour": 5,
+  "name": "CR S29 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s29_j5.html"
+ },
+ {
+  "semaine": 29,
+  "jour": 6,
+  "name": "CR S29 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s29_j6.html"
+ },
+ {
+  "semaine": 30,
+  "jour": 1,
+  "name": "CR S30 J1 – Étude n°133",
+  "subject": "29 600 € de chiffre d'affaires… et −888 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s30_j1.html"
+ },
+ {
+  "semaine": 30,
+  "jour": 2,
+  "name": "CR S30 J2 – Étude n°134",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s30_j2.html"
+ },
+ {
+  "semaine": 30,
+  "jour": 3,
+  "name": "CR S30 J3 – Étude n°135",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 4 340 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s30_j3.html"
+ },
+ {
+  "semaine": 30,
+  "jour": 4,
+  "name": "CR S30 J4 – Étude n°136",
+  "subject": "4 770 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s30_j4.html"
+ },
+ {
+  "semaine": 30,
+  "jour": 5,
+  "name": "CR S30 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s30_j5.html"
+ },
+ {
+  "semaine": 30,
+  "jour": 6,
+  "name": "CR S30 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s30_j6.html"
+ },
+ {
+  "semaine": 31,
+  "jour": 1,
+  "name": "CR S31 J1 – Étude n°137",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s31_j1.html"
+ },
+ {
+  "semaine": 31,
+  "jour": 2,
+  "name": "CR S31 J2 – Étude n°138",
+  "subject": "Vous payez vos fournisseurs en 19 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s31_j2.html"
+ },
+ {
+  "semaine": 31,
+  "jour": 3,
+  "name": "CR S31 J3 – Étude n°139",
+  "subject": "À quel prix vendre pour garder 40 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s31_j3.html"
+ },
+ {
+  "semaine": 31,
+  "jour": 4,
+  "name": "CR S31 J4 – Étude n°140",
+  "subject": "Combien rapporte une heure de travail ? Ici, 50,2 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s31_j4.html"
+ },
+ {
+  "semaine": 31,
+  "jour": 5,
+  "name": "CR S31 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s31_j5.html"
+ },
+ {
+  "semaine": 31,
+  "jour": 6,
+  "name": "CR S31 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s31_j6.html"
+ },
+ {
+  "semaine": 32,
+  "jour": 1,
+  "name": "CR S32 J1 – Étude n°141",
+  "subject": "Une remise de 20 % qui coûte 2 200 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s32_j1.html"
+ },
+ {
+  "semaine": 32,
+  "jour": 2,
+  "name": "CR S32 J2 – Étude n°142",
+  "subject": "17 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s32_j2.html"
+ },
+ {
+  "semaine": 32,
+  "jour": 3,
+  "name": "CR S32 J3 – Étude n°143",
+  "subject": "3 080 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s32_j3.html"
+ },
+ {
+  "semaine": 32,
+  "jour": 4,
+  "name": "CR S32 J4 – Étude n°144",
+  "subject": "Des ventes correctes… et un compte à −860 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s32_j4.html"
+ },
+ {
+  "semaine": 32,
+  "jour": 5,
+  "name": "CR S32 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s32_j5.html"
+ },
+ {
+  "semaine": 32,
+  "jour": 6,
+  "name": "CR S32 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s32_j6.html"
+ },
+ {
+  "semaine": 33,
+  "jour": 1,
+  "name": "CR S33 J1 – Étude n°145",
+  "subject": "400 prestations dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s33_j1.html"
+ },
+ {
+  "semaine": 33,
+  "jour": 2,
+  "name": "CR S33 J2 – Étude n°146",
+  "subject": "35 000 € de chiffre d'affaires… et −1 050 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s33_j2.html"
+ },
+ {
+  "semaine": 33,
+  "jour": 3,
+  "name": "CR S33 J3 – Étude n°147",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s33_j3.html"
+ },
+ {
+  "semaine": 33,
+  "jour": 4,
+  "name": "CR S33 J4 – Étude n°148",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 2 560 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s33_j4.html"
+ },
+ {
+  "semaine": 33,
+  "jour": 5,
+  "name": "CR S33 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s33_j5.html"
+ },
+ {
+  "semaine": 33,
+  "jour": 6,
+  "name": "CR S33 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s33_j6.html"
+ },
+ {
+  "semaine": 34,
+  "jour": 1,
+  "name": "CR S34 J1 – Étude n°149",
+  "subject": "4 500 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s34_j1.html"
+ },
+ {
+  "semaine": 34,
+  "jour": 2,
+  "name": "CR S34 J2 – Étude n°150",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s34_j2.html"
+ },
+ {
+  "semaine": 34,
+  "jour": 3,
+  "name": "CR S34 J3 – Étude n°151",
+  "subject": "Vous payez vos fournisseurs en 8 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s34_j3.html"
+ },
+ {
+  "semaine": 34,
+  "jour": 4,
+  "name": "CR S34 J4 – Étude n°152",
+  "subject": "À quel prix vendre pour garder 45 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s34_j4.html"
+ },
+ {
+  "semaine": 34,
+  "jour": 5,
+  "name": "CR S34 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s34_j5.html"
+ },
+ {
+  "semaine": 34,
+  "jour": 6,
+  "name": "CR S34 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s34_j6.html"
+ },
+ {
+  "semaine": 35,
+  "jour": 1,
+  "name": "CR S35 J1 – Étude n°153",
+  "subject": "Combien rapporte une heure de travail ? Ici, 89,1 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s35_j1.html"
+ },
+ {
+  "semaine": 35,
+  "jour": 2,
+  "name": "CR S35 J2 – Étude n°154",
+  "subject": "Une remise de 10 % qui coûte 2 280 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s35_j2.html"
+ },
+ {
+  "semaine": 35,
+  "jour": 3,
+  "name": "CR S35 J3 – Étude n°155",
+  "subject": "9 500 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s35_j3.html"
+ },
+ {
+  "semaine": 35,
+  "jour": 4,
+  "name": "CR S35 J4 – Étude n°156",
+  "subject": "3 450 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s35_j4.html"
+ },
+ {
+  "semaine": 35,
+  "jour": 5,
+  "name": "CR S35 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s35_j5.html"
+ },
+ {
+  "semaine": 35,
+  "jour": 6,
+  "name": "CR S35 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s35_j6.html"
+ },
+ {
+  "semaine": 36,
+  "jour": 1,
+  "name": "CR S36 J1 – Étude n°157",
+  "subject": "Des ventes correctes… et un compte à −520 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s36_j1.html"
+ },
+ {
+  "semaine": 36,
+  "jour": 2,
+  "name": "CR S36 J2 – Étude n°158",
+  "subject": "680 couverts dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s36_j2.html"
+ },
+ {
+  "semaine": 36,
+  "jour": 3,
+  "name": "CR S36 J3 – Étude n°159",
+  "subject": "40 400 € de chiffre d'affaires… et −1 212 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s36_j3.html"
+ },
+ {
+  "semaine": 36,
+  "jour": 4,
+  "name": "CR S36 J4 – Étude n°160",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s36_j4.html"
+ },
+ {
+  "semaine": 36,
+  "jour": 5,
+  "name": "CR S36 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s36_j5.html"
+ },
+ {
+  "semaine": 36,
+  "jour": 6,
+  "name": "CR S36 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s36_j6.html"
+ },
+ {
+  "semaine": 37,
+  "jour": 1,
+  "name": "CR S37 J1 – Étude n°161",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 780 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s37_j1.html"
+ },
+ {
+  "semaine": 37,
+  "jour": 2,
+  "name": "CR S37 J2 – Étude n°162",
+  "subject": "4 020 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s37_j2.html"
+ },
+ {
+  "semaine": 37,
+  "jour": 3,
+  "name": "CR S37 J3 – Étude n°163",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s37_j3.html"
+ },
+ {
+  "semaine": 37,
+  "jour": 4,
+  "name": "CR S37 J4 – Étude n°164",
+  "subject": "Vous payez vos fournisseurs en 15 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s37_j4.html"
+ },
+ {
+  "semaine": 37,
+  "jour": 5,
+  "name": "CR S37 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s37_j5.html"
+ },
+ {
+  "semaine": 37,
+  "jour": 6,
+  "name": "CR S37 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s37_j6.html"
+ },
+ {
+  "semaine": 38,
+  "jour": 1,
+  "name": "CR S38 J1 – Étude n°165",
+  "subject": "À quel prix vendre pour garder 30 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s38_j1.html"
+ },
+ {
+  "semaine": 38,
+  "jour": 2,
+  "name": "CR S38 J2 – Étude n°166",
+  "subject": "Combien rapporte une heure de travail ? Ici, 39,4 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s38_j2.html"
+ },
+ {
+  "semaine": 38,
+  "jour": 3,
+  "name": "CR S38 J3 – Étude n°167",
+  "subject": "Une remise de 15 % qui coûte 3 412 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s38_j3.html"
+ },
+ {
+  "semaine": 38,
+  "jour": 4,
+  "name": "CR S38 J4 – Étude n°168",
+  "subject": "15 500 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s38_j4.html"
+ },
+ {
+  "semaine": 38,
+  "jour": 5,
+  "name": "CR S38 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s38_j5.html"
+ },
+ {
+  "semaine": 38,
+  "jour": 6,
+  "name": "CR S38 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s38_j6.html"
+ },
+ {
+  "semaine": 39,
+  "jour": 1,
+  "name": "CR S39 J1 – Étude n°169",
+  "subject": "1 600 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s39_j1.html"
+ },
+ {
+  "semaine": 39,
+  "jour": 2,
+  "name": "CR S39 J2 – Étude n°170",
+  "subject": "Des ventes correctes… et un compte à −1 030 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s39_j2.html"
+ },
+ {
+  "semaine": 39,
+  "jour": 3,
+  "name": "CR S39 J3 – Étude n°171",
+  "subject": "960 prestations dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s39_j3.html"
+ },
+ {
+  "semaine": 39,
+  "jour": 4,
+  "name": "CR S39 J4 – Étude n°172",
+  "subject": "27 800 € de chiffre d'affaires… et −834 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s39_j4.html"
+ },
+ {
+  "semaine": 39,
+  "jour": 5,
+  "name": "CR S39 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s39_j5.html"
+ },
+ {
+  "semaine": 39,
+  "jour": 6,
+  "name": "CR S39 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s39_j6.html"
+ },
+ {
+  "semaine": 40,
+  "jour": 1,
+  "name": "CR S40 J1 – Étude n°173",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s40_j1.html"
+ },
+ {
+  "semaine": 40,
+  "jour": 2,
+  "name": "CR S40 J2 – Étude n°174",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 2 600 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s40_j2.html"
+ },
+ {
+  "semaine": 40,
+  "jour": 3,
+  "name": "CR S40 J3 – Étude n°175",
+  "subject": "11 100 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s40_j3.html"
+ },
+ {
+  "semaine": 40,
+  "jour": 4,
+  "name": "CR S40 J4 – Étude n°176",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s40_j4.html"
+ },
+ {
+  "semaine": 40,
+  "jour": 5,
+  "name": "CR S40 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s40_j5.html"
+ },
+ {
+  "semaine": 40,
+  "jour": 6,
+  "name": "CR S40 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s40_j6.html"
+ },
+ {
+  "semaine": 41,
+  "jour": 1,
+  "name": "CR S41 J1 – Étude n°177",
+  "subject": "Vous payez vos fournisseurs en 15 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s41_j1.html"
+ },
+ {
+  "semaine": 41,
+  "jour": 2,
+  "name": "CR S41 J2 – Étude n°178",
+  "subject": "À quel prix vendre pour garder 35 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s41_j2.html"
+ },
+ {
+  "semaine": 41,
+  "jour": 3,
+  "name": "CR S41 J3 – Étude n°179",
+  "subject": "Combien rapporte une heure de travail ? Ici, 68,1 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s41_j3.html"
+ },
+ {
+  "semaine": 41,
+  "jour": 4,
+  "name": "CR S41 J4 – Étude n°180",
+  "subject": "Une remise de 20 % qui coûte 4 480 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s41_j4.html"
+ },
+ {
+  "semaine": 41,
+  "jour": 5,
+  "name": "CR S41 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s41_j5.html"
+ },
+ {
+  "semaine": 41,
+  "jour": 6,
+  "name": "CR S41 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s41_j6.html"
+ },
+ {
+  "semaine": 42,
+  "jour": 1,
+  "name": "CR S42 J1 – Étude n°181",
+  "subject": "8 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s42_j1.html"
+ },
+ {
+  "semaine": 42,
+  "jour": 2,
+  "name": "CR S42 J2 – Étude n°182",
+  "subject": "1 970 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s42_j2.html"
+ },
+ {
+  "semaine": 42,
+  "jour": 3,
+  "name": "CR S42 J3 – Étude n°183",
+  "subject": "Des ventes correctes… et un compte à −690 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s42_j3.html"
+ },
+ {
+  "semaine": 42,
+  "jour": 4,
+  "name": "CR S42 J4 – Étude n°184",
+  "subject": "610 couverts dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s42_j4.html"
+ },
+ {
+  "semaine": 42,
+  "jour": 5,
+  "name": "CR S42 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s42_j5.html"
+ },
+ {
+  "semaine": 42,
+  "jour": 6,
+  "name": "CR S42 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s42_j6.html"
+ },
+ {
+  "semaine": 43,
+  "jour": 1,
+  "name": "CR S43 J1 – Étude n°185",
+  "subject": "33 200 € de chiffre d'affaires… et −996 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s43_j1.html"
+ },
+ {
+  "semaine": 43,
+  "jour": 2,
+  "name": "CR S43 J2 – Étude n°186",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s43_j2.html"
+ },
+ {
+  "semaine": 43,
+  "jour": 3,
+  "name": "CR S43 J3 – Étude n°187",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 3 400 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s43_j3.html"
+ },
+ {
+  "semaine": 43,
+  "jour": 4,
+  "name": "CR S43 J4 – Étude n°188",
+  "subject": "10 935 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s43_j4.html"
+ },
+ {
+  "semaine": 43,
+  "jour": 5,
+  "name": "CR S43 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s43_j5.html"
+ },
+ {
+  "semaine": 43,
+  "jour": 6,
+  "name": "CR S43 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s43_j6.html"
+ },
+ {
+  "semaine": 44,
+  "jour": 1,
+  "name": "CR S44 J1 – Étude n°189",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s44_j1.html"
+ },
+ {
+  "semaine": 44,
+  "jour": 2,
+  "name": "CR S44 J2 – Étude n°190",
+  "subject": "Vous payez vos fournisseurs en 24 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s44_j2.html"
+ },
+ {
+  "semaine": 44,
+  "jour": 3,
+  "name": "CR S44 J3 – Étude n°191",
+  "subject": "À quel prix vendre pour garder 40 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s44_j3.html"
+ },
+ {
+  "semaine": 44,
+  "jour": 4,
+  "name": "CR S44 J4 – Étude n°192",
+  "subject": "Combien rapporte une heure de travail ? Ici, 31,4 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s44_j4.html"
+ },
+ {
+  "semaine": 44,
+  "jour": 5,
+  "name": "CR S44 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s44_j5.html"
+ },
+ {
+  "semaine": 44,
+  "jour": 6,
+  "name": "CR S44 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s44_j6.html"
+ },
+ {
+  "semaine": 45,
+  "jour": 1,
+  "name": "CR S45 J1 – Étude n°193",
+  "subject": "Une remise de 10 % qui coûte 1 305 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s45_j1.html"
+ },
+ {
+  "semaine": 45,
+  "jour": 2,
+  "name": "CR S45 J2 – Étude n°194",
+  "subject": "14 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s45_j2.html"
+ },
+ {
+  "semaine": 45,
+  "jour": 3,
+  "name": "CR S45 J3 – Étude n°195",
+  "subject": "2 340 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s45_j3.html"
+ },
+ {
+  "semaine": 45,
+  "jour": 4,
+  "name": "CR S45 J4 – Étude n°196",
+  "subject": "Des ventes correctes… et un compte à −350 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s45_j4.html"
+ },
+ {
+  "semaine": 45,
+  "jour": 5,
+  "name": "CR S45 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s45_j5.html"
+ },
+ {
+  "semaine": 45,
+  "jour": 6,
+  "name": "CR S45 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s45_j6.html"
+ },
+ {
+  "semaine": 46,
+  "jour": 1,
+  "name": "CR S46 J1 – Étude n°197",
+  "subject": "890 articles dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s46_j1.html"
+ },
+ {
+  "semaine": 46,
+  "jour": 2,
+  "name": "CR S46 J2 – Étude n°198",
+  "subject": "38 600 € de chiffre d'affaires… et −1 158 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s46_j2.html"
+ },
+ {
+  "semaine": 46,
+  "jour": 3,
+  "name": "CR S46 J3 – Étude n°199",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s46_j3.html"
+ },
+ {
+  "semaine": 46,
+  "jour": 4,
+  "name": "CR S46 J4 – Étude n°200",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 5 220 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s46_j4.html"
+ },
+ {
+  "semaine": 46,
+  "jour": 5,
+  "name": "CR S46 J5 – Démo",
+  "subject": "Démo : un seuil d'alerte sur votre trésorerie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s46_j5.html"
+ },
+ {
+  "semaine": 46,
+  "jour": 6,
+  "name": "CR S46 J6 – Démo",
+  "subject": "Démo : 6 chiffres pour piloter un commerce",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s46_j6.html"
+ },
+ {
+  "semaine": 47,
+  "jour": 1,
+  "name": "CR S47 J1 – Étude n°201",
+  "subject": "10 560 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s47_j1.html"
+ },
+ {
+  "semaine": 47,
+  "jour": 2,
+  "name": "CR S47 J2 – Étude n°202",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s47_j2.html"
+ },
+ {
+  "semaine": 47,
+  "jour": 3,
+  "name": "CR S47 J3 – Étude n°203",
+  "subject": "Vous payez vos fournisseurs en 11 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s47_j3.html"
+ },
+ {
+  "semaine": 47,
+  "jour": 4,
+  "name": "CR S47 J4 – Étude n°204",
+  "subject": "À quel prix vendre pour garder 45 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s47_j4.html"
+ },
+ {
+  "semaine": 47,
+  "jour": 5,
+  "name": "CR S47 J5 – Démo",
+  "subject": "Démo : une année de prestations résumée en 6 chiffres",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s47_j5.html"
+ },
+ {
+  "semaine": 47,
+  "jour": 6,
+  "name": "CR S47 J6 – Démo",
+  "subject": "Démo : le bilan du mois en 2 minutes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s47_j6.html"
+ },
+ {
+  "semaine": 48,
+  "jour": 1,
+  "name": "CR S48 J1 – Étude n°205",
+  "subject": "Combien rapporte une heure de travail ? Ici, 53,8 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s48_j1.html"
+ },
+ {
+  "semaine": 48,
+  "jour": 2,
+  "name": "CR S48 J2 – Étude n°206",
+  "subject": "Une remise de 15 % qui coûte 1 950 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s48_j2.html"
+ },
+ {
+  "semaine": 48,
+  "jour": 3,
+  "name": "CR S48 J3 – Étude n°207",
+  "subject": "20 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s48_j3.html"
+ },
+ {
+  "semaine": 48,
+  "jour": 4,
+  "name": "CR S48 J4 – Étude n°208",
+  "subject": "2 710 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s48_j4.html"
+ },
+ {
+  "semaine": 48,
+  "jour": 5,
+  "name": "CR S48 J5 – Démo",
+  "subject": "Démo : repérer le point bas de trésorerie de l'année",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s48_j5.html"
+ },
+ {
+  "semaine": 48,
+  "jour": 6,
+  "name": "CR S48 J6 – Démo",
+  "subject": "Démo : où passe votre marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s48_j6.html"
+ },
+ {
+  "semaine": 49,
+  "jour": 1,
+  "name": "CR S49 J1 – Étude n°001",
+  "subject": "Des ventes correctes… et un compte à −350 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s49_j1.html"
+ },
+ {
+  "semaine": 49,
+  "jour": 2,
+  "name": "CR S49 J2 – Étude n°002",
+  "subject": "470 articles dans le mois, et pourtant une perte",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s49_j2.html"
+ },
+ {
+  "semaine": 49,
+  "jour": 3,
+  "name": "CR S49 J3 – Étude n°003",
+  "subject": "29 600 € de chiffre d'affaires… et −888 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s49_j3.html"
+ },
+ {
+  "semaine": 49,
+  "jour": 4,
+  "name": "CR S49 J4 – Étude n°004",
+  "subject": "Le chiffre d'affaires minimum pour ne pas perdre d'argent",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s49_j4.html"
+ },
+ {
+  "semaine": 49,
+  "jour": 5,
+  "name": "CR S49 J5 – Démo",
+  "subject": "Démo : la saisie qui prend 30 secondes",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s49_j5.html"
+ },
+ {
+  "semaine": 49,
+  "jour": 6,
+  "name": "CR S49 J6 – Démo",
+  "subject": "Démo : la trésorerie réelle, catégorie par catégorie",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s49_j6.html"
+ },
+ {
+  "semaine": 50,
+  "jour": 1,
+  "name": "CR S50 J1 – Étude n°005",
+  "subject": "Prévoir aujourd'hui le solde de fin de mois : 2 580 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s50_j1.html"
+ },
+ {
+  "semaine": 50,
+  "jour": 2,
+  "name": "CR S50 J2 – Étude n°006",
+  "subject": "9 045 € qui dorment dans la réserve",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s50_j2.html"
+ },
+ {
+  "semaine": 50,
+  "jour": 3,
+  "name": "CR S50 J3 – Étude n°007",
+  "subject": "Vos clients vous paient-ils à temps ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s50_j3.html"
+ },
+ {
+  "semaine": 50,
+  "jour": 4,
+  "name": "CR S50 J4 – Étude n°008",
+  "subject": "Vous payez vos fournisseurs en 14 jours : trop vite ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s50_j4.html"
+ },
+ {
+  "semaine": 50,
+  "jour": 5,
+  "name": "CR S50 J5 – Démo",
+  "subject": "Démo : le taux de rentabilité, calculé pour vous",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s50_j5.html"
+ },
+ {
+  "semaine": 50,
+  "jour": 6,
+  "name": "CR S50 J6 – Démo",
+  "subject": "Démo : vos chiffres mois par mois, sans formule",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s50_j6.html"
+ },
+ {
+  "semaine": 51,
+  "jour": 1,
+  "name": "CR S51 J1 – Étude n°009",
+  "subject": "À quel prix vendre pour garder 30 % de marge ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s51_j1.html"
+ },
+ {
+  "semaine": 51,
+  "jour": 2,
+  "name": "CR S51 J2 – Étude n°010",
+  "subject": "Combien rapporte une heure de travail ? Ici, 40,8 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s51_j2.html"
+ },
+ {
+  "semaine": 51,
+  "jour": 3,
+  "name": "CR S51 J3 – Étude n°011",
+  "subject": "Une remise de 15 % qui coûte 2 828 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s51_j3.html"
+ },
+ {
+  "semaine": 51,
+  "jour": 4,
+  "name": "CR S51 J4 – Étude n°012",
+  "subject": "11 000 € d'investissement : rentable ou pas ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s51_j4.html"
+ },
+ {
+  "semaine": 51,
+  "jour": 5,
+  "name": "CR S51 J5 – Démo",
+  "subject": "Démo : un restaurant piloté sur une seule page",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s51_j5.html"
+ },
+ {
+  "semaine": 51,
+  "jour": 6,
+  "name": "CR S51 J6 – Démo",
+  "subject": "Démo : votre activité de services en un tableau",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s51_j6.html"
+ },
+ {
+  "semaine": 52,
+  "jour": 1,
+  "name": "CR S52 J1 – Étude n°013",
+  "subject": "1 600 € sous budget : que faut-il en penser ?",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s52_j1.html"
+ },
+ {
+  "semaine": 52,
+  "jour": 2,
+  "name": "CR S52 J2 – Étude n°014",
+  "subject": "Des ventes correctes… et un compte à −860 €",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s52_j2.html"
+ },
+ {
+  "semaine": 52,
+  "jour": 3,
+  "name": "CR S52 J3 – Étude n°015",
+  "subject": "750 ventes dans le mois, et pourtant presque rien de gagné",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s52_j3.html"
+ },
+ {
+  "semaine": 52,
+  "jour": 4,
+  "name": "CR S52 J4 – Étude n°016",
+  "subject": "35 000 € de chiffre d'affaires… et −1 050 € à la fin",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s52_j4.html"
+ },
+ {
+  "semaine": 52,
+  "jour": 5,
+  "name": "CR S52 J5 – Démo",
+  "subject": "Démo : du chiffre d'affaires au résultat net",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s52_j5.html"
+ },
+ {
+  "semaine": 52,
+  "jour": 6,
+  "name": "CR S52 J6 – Démo",
+  "subject": "Démo : vos factures, saisies une fois, utilisées partout",
+  "htmlUrl": "https://raw.githubusercontent.com/PilotageExcel/PilotageExcel/main/campagnes/brevo/s52_j6.html"
+ }
+]
