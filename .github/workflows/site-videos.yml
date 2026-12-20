@@ -2,7 +2,7 @@ name: Videos de demonstration pour le site
 on:
   push:
     branches: [claude/site-mirror]
-    paths: [.github/videos.txt]
+    paths: [.github/videos.txt, .github/workflows/site-videos.yml]
 permissions:
   contents: write
 jobs:
@@ -10,9 +10,12 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with: { ref: claude/site-mirror, fetch-depth: 1, sparse-checkout: |
+        with:
+          ref: claude/site-mirror
+          fetch-depth: 1
+          sparse-checkout: |
             .github
-            site }
+            site
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
       - name: Telecharger et optimiser
         run: |
@@ -26,4 +29,4 @@ jobs:
           ls -la site/videos
       - run: |
           git config user.name "Claude" && git config user.email "noreply@anthropic.com"
-          git add site/videos && git commit -m "Videos de demonstration (720p) pour le site" && git push origin HEAD:claude/site-mirror
+          git add site/videos && git commit -m "Videos de demonstration (720p) pour le site" && git pull --rebase origin claude/site-mirror && git push origin HEAD:claude/site-mirror
