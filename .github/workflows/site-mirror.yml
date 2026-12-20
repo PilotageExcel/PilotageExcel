@@ -1,0 +1,26 @@
+name: Copie du site pilotageexcel.fr
+on:
+  push:
+    branches: [claude/site-mirror]
+    paths: [.github/workflows/site-mirror.yml]
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/site-mirror, fetch-depth: 1, sparse-checkout: .github }
+      - name: Copier le site
+        run: |
+          mkdir -p site && cd site
+          for p in "" essentiel-commerce performance-commerce entrepreneur-commerce essentiel-services performance-services entrepreneur-services; do
+            wget -q -e robots=off --page-requisites --adjust-extension --span-hosts --domains pilotageexcel.fr --no-parent -x -nH "https://pilotageexcel.fr/$p" || true
+          done
+          wget -q -e robots=off -r -l 2 --page-requisites --adjust-extension --domains pilotageexcel.fr -nH "https://pilotageexcel.fr/" || true
+          find . -type f | sort > ../liste_fichiers.txt; wc -l ../liste_fichiers.txt; du -sh .
+      - name: Enregistrer la copie
+        run: |
+          git config user.name "Claude" && git config user.email "noreply@anthropic.com"
+          git sparse-checkout disable || true
+          git add -f site liste_fichiers.txt && git commit -m "Copie du site pilotageexcel.fr (miroir)" && git push origin HEAD:claude/site-mirror
