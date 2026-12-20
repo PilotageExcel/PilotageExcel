@@ -1,0 +1,29 @@
+name: Videos de demonstration pour le site
+on:
+  push:
+    branches: [claude/site-mirror]
+    paths: [.github/videos.txt]
+permissions:
+  contents: write
+jobs:
+  videos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: claude/site-mirror, fetch-depth: 1, sparse-checkout: |
+            .github
+            site }
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - name: Telecharger et optimiser
+        run: |
+          mkdir -p site/videos
+          while read name url; do
+            [ -z "$name" ] && continue
+            curl -sfL -o "/tmp/$name.mp4" "$url"
+            ffmpeg -v error -y -i "/tmp/$name.mp4" -vf scale=1280:-2 -c:v libx264 -preset slow -crf 24 -c:a aac -b:a 128k -movflags +faststart "site/videos/$name.mp4"
+            ffmpeg -v error -y -ss 4 -i "/tmp/$name.mp4" -frames:v 1 -vf scale=1280:-2 -q:v 4 "site/videos/$name.jpg"
+          done < .github/videos.txt
+          ls -la site/videos
+      - run: |
+          git config user.name "Claude" && git config user.email "noreply@anthropic.com"
+          git add site/videos && git commit -m "Videos de demonstration (720p) pour le site" && git push origin HEAD:claude/site-mirror
