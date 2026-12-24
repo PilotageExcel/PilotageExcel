@@ -1,0 +1,22 @@
+from h import *
+META=dict(file='/tmp/yt/calc/leviers.xlsx',tabs=['Leviers'],pied='Exemple fictif · montants hors taxes',
+sheets={'Leviers':dict(mr=10,mc=5,cw=[160,115,115,125,125],nom='Leviers',fm={'B7':'=B5*B6','B10':'=B7-B8-B9','C10':'=C7-C8-C9'})},
+ov={'hook':L('Trois façons de vendre 5 % de plus',('Augmenter les prix','Même nombre de clients'),('Trouver des clients','Même panier'),('Vendre un article de plus','Mêmes clients')),
+'res':D('Résultat du mois, selon le levier',('Prix',V,[['2 000 € au départ','3 500 €',V]]),('Clients',N,[['2 000 € au départ','2 750 €']]),('Articles',N,[['2 000 € au départ','2 750 €']])),
+'perte':D('Et si des clients partent ?',('Prix + 5 %',N,[['Marge par client','16,50 €']]),('Avant d’y perdre',V,[['Clients qui peuvent partir','90 sur 1 000',V]])),
+'action':L('Par quoi commencer ?',('Le prix : sur quelques produits','Ceux que l’on ne compare pas ailleurs'),('L’article en plus : à la caisse','Une proposition simple, toujours la même'),('Les clients : en dernier','C’est le levier le plus cher')),
+'cta':CTA('Formation Développer ses ventes','Prix, volume, panier, en vidéos courtes','pilotageexcel.fr/formations','Prix, clients ou panier ?')})
+A='1 · Le départ';B='2 · Les trois leviers';C='3 · Le risque'
+S=[
+("Commerçants, vous voulez vendre 5 % de plus. Vous pouvez augmenter vos prix, trouver de nouveaux clients, ou vendre un article de plus à chacun. Lequel rapporte le plus ? Pas celui que l’on croit.",'',[('','ov','hook'),('Vous pouvez','it',1),('trouver','it',2),('ou vendre','it',3)]),
+("Pour le savoir, on compare les trois dans un même tableau Excel. Avec le même objectif : 5 %.",'',[]),
+("Voici une boutique fictive. 1 000 clients par mois. Un panier moyen de 30 euros. Elle vend donc pour 30 000 euros.",A,[('','ov',''),('','sheet','Leviers'),('','cam','A1:E10')]+[('','type',c+str(k),'') for c in 'BCDE' for k in range(5,11)]+[('1 000','type','B5','1 000'),('30 euros','type','B6','30 €'),('30 000','type','B7','30 000 €')]),
+("Elle achète ses produits 15 000 euros. Elle paie 13 000 euros de charges fixes. Il lui reste 2 000 euros.",A,[('15 000','type','B8','15 000 €'),('13 000','type','B9','13 000 €'),('2 000','type','B10','2 000 €')]),
+("Premier levier : le prix. Le panier passe à 31 euros 50. Les ventes montent à 31 500 euros. Mais regardez les achats : ils ne bougent pas. Les produits coûtent toujours 15 000 euros. Il reste 3 500 euros.",B,[('Le panier','type','C5','1 000'),('31 euros','type','C6','31,50 €'),('31 500','type','C7','31 500 €'),('15 000','type','C8','15 000 €'),('15 000','type','C9','13 000 €'),('3 500','type','C10','3 500 €')]),
+("Deuxième levier : 50 clients de plus. Les ventes montent aussi à 31 500 euros. Mais il faut acheter plus de produits : 15 750 euros. Il reste 2 750 euros.",B,[('50 clients','type','D5','1 050'),('50 clients','type','D6','30 €'),('31 500','type','D7','31 500 €'),('15 750','type','D8','15 750 €'),('15 750','type','D9','13 000 €'),('2 750','type','D10','2 750 €')]),
+("Troisième levier : un article de plus dans le panier. Le calcul est le même. Il reste 2 750 euros.",B,[('un article','type','E5','1 000'),('un article','type','E6','31,50 €'),('Le calcul','type','E7','31 500 €'),('Le calcul','type','E8','15 750 €'),('Le calcul','type','E9','13 000 €'),('2 750','type','E10','2 750 €')]),
+("Les ventes sont identiques. Le résultat, lui, change beaucoup. Avec le prix, il augmente de 1 500 euros. Avec les deux autres, de 750 euros. Le prix rapporte deux fois plus.",B,[('','ov','res'),('Avec le prix','it',1),('Avec les','it',2),('de 750','it',3)]),
+("Mais une hausse de prix peut faire partir des clients. Combien ? Avec le nouveau prix, chaque client laisse 16 euros 50 de marge, au lieu de 15. La boutique peut donc perdre 90 clients sur 1 000 avant de gagner moins qu’avant.",C,[('','ov','perte'),('chaque client','it',1),('La boutique','it',2)]),
+("Par quoi commencer ? Par le prix, mais sur quelques produits seulement, ceux que l’on ne compare pas ailleurs. Ensuite, proposez un article en caisse. Et cherchez de nouveaux clients en dernier, car c’est le plus cher.",'4 · L’ordre',[('','ov','action'),('Par le prix','it',1),('Ensuite','it',2),('Et cherchez','it',3)]),
+("Notre formation reprend les trois leviers, avec des exemples par métier. Le lien est sous la vidéo. Et vous, lequel allez-vous essayer en premier ? Dites-le en commentaire.",'',fin(('Notre formation','Le lien','Et vous'))),
+]

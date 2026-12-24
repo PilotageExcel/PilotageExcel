@@ -1,0 +1,28 @@
+P='/tmp/yt/calc/marge.xlsx'
+META=dict(file=P,tabs=['Marges','Prix juste'],pied='Exemple fictif · montants hors taxes',
+sheets={'Marges':dict(mr=8,mc=6,cw=[125,110,115,85,120,125],keep=0,fm={'D5':'=C5-B5','E5':'=D5/B5','F5':'=D5/C5'}),'Prix juste':dict(mr=5,mc=6,cw=[90,105,145,95,115,115],fm={'D5':'=B5/(1-C5)','E5':'=B5*1,4','F5':'=D5-E5'})},
+ov={'hook':dict(type='formule',t='Vous visez 40 % de marge ?',items=[['240 €','coût d’achat HT'],['1,40','coefficient','#b5382a','×'],['336 €','prix de vente HT','#5b6876','=']],r='Vous gardez 28,6 % du prix, pas 40 %'),
+'plan':dict(type='liste',t='Un prix juste en trois étapes',items=[['Comprendre les deux taux','Taux de marge et taux de marque'],['Les calculer dans Excel','Deux formules à recopier'],['Trouver le bon prix','Sans vous tromper de calcul']]),
+'quand':dict(type='duel',t='Même marge, deux regards',items=[dict(t='Taux de marge',c='#0f7b55',l=[['On compare au','coût d’achat'],['Utile pour','fixer un prix']]),dict(t='Taux de marque',l=[['On compare au','prix de vente'],['Utile pour','comparer ses produits']])]),
+'perte':dict(type='duel',t='Une table achetée 240 €',items=[dict(t='Coût × 1,40',c='#b5382a',l=[['Prix','336 €'],['Taux de marque','28,6 %','#b5382a']]),dict(t='Coût ÷ 0,60',c='#0f7b55',l=[['Prix','400 €'],['Taux de marque','40 %','#0f7b55']])],note='64 € d’écart × 50 tables = 3 200 €'),
+'remise':dict(type='duel',t='10 % de remise sur la lampe',items=[dict(t='Sans remise',l=[['Prix','100 €'],['Coût','60 €'],['Marge','40 €','#0f7b55']]),dict(t='Avec remise',c='#b5382a',l=[['Prix','90 €'],['Coût','60 €'],['Marge','30 €','#b5382a']])],note='10 % de remise = 25 % de marge en moins'),
+'action':dict(type='liste',t='À faire cette semaine',items=[['Prenez vos dix meilleures ventes',''],['Calculez leur taux de marque',''],['Corrigez d’abord le plus bas','']]),
+'cta':dict(type='cta',t='Formation Marges',s='6 vidéos courtes, supports PowerPoint et Word',url='pilotageexcel.fr/formations',q='Et vous, quel taux utilisez-vous ?')})
+C='1 · Les deux taux';T='3 · Le bon prix'
+S=[
+("Vous dirigez un commerce, vous voulez garder 40 % sur chaque vente, et vous multipliez votre prix d’achat par 1,40 ? Alors vous vendez trop bas.",'',[('','ov','hook'),('Vous dirigez','it',1),('vous multipliez','it',2),('par 1,40','it',3)]),
+("Une table achetée 240 euros, vendue 336 euros, ne vous laisse pas 40 % du prix. Elle vous laisse 28,6 %.",'',[('Elle vous','it',4)]),
+("Dans cette vidéo, vous allez comprendre la différence entre taux de marge et taux de marque, les calculer dans Excel, puis trouver le bon prix de vente.",'',[('','ov','plan'),('comprendre','it',1),('les calculer','it',2),('puis trouver','it',3)]),
+("Ouvrons un tableau tout simple. Une ligne par produit, avec le coût d’achat hors taxes, et le prix de vente hors taxes.",C,[('','ov',''),('','sheet','Marges'),('','cam','A1:F8'),('Une ligne','hl','A5:A7'),('le coût','hl','B5:B7'),('le prix','hl','C5:C7')]),
+("La marge, c’est la différence entre les deux. La lampe coûte 60 euros et se vend 100 euros. Il reste 40 euros.",C,[('La lampe','cam','A4:F6'),('60','hl','B5:B5'),('100','hl','C5:C5'),('40 euros','type','D5','40 €')]),
+("Le taux de marge compare ces 40 euros au coût d’achat. 40 divisé par 60, cela fait 66,7 %.",C,[('au coût','hl','B5:B5'),('66,7','type','E5','66,7 %')]),
+("Le taux de marque compare les mêmes 40 euros au prix de vente. 40 divisé par 100, cela fait 40 %.",C,[('au prix','hl','C5:C5'),('cela fait','type','F5','40,0 %')]),
+("Recopiez les formules vers le bas. Regardez le coussin : 150 % de taux de marge, mais 60 % de taux de marque. C’est pourtant la même marge, 18 euros.",'2 · Recopier',[('','cam','A1:F8'),('','type','D6','18 €'),('','type','E6','150,0 %'),('les formules','type','F6','60,0 %'),('vers le bas','type','D7','96 €'),('vers le bas','type','E7','40,0 %'),('vers le bas','type','F7','28,6 %'),('Regardez','hl','A6:F6'),('150','hl','E6:E6'),('mais 60','hl','F6:F6'),('18 euros','hl','D6:D6')]),
+("Alors, lequel choisir ? Le taux de marge vous aide à fixer un prix à partir d’un coût. Le taux de marque vous aide à comparer vos produits entre eux.",'2 · Lequel choisir',[('','ov','quand'),('Le taux de marge','it',1),('Le taux de marque','it',2)]),
+("Passons au bon prix. Vous voulez garder 40 % du prix de vente. Il ne faut pas multiplier, il faut diviser. Le coût, divisé par 1 moins 40 %, donc par 0,60.",T,[('','ov',''),('','sheet','Prix juste'),('','cam','A1:F5'),('garder 40','hl','C5:C5'),('Le coût','hl','B5:B5'),('Le coût','cam','A1:F5')]),
+("Pour la table : 240 divisé par 0,60. Le prix juste est de 400 euros, et non de 336.",T,[('400','type','D5','400 €'),('336','type','E5','336 €'),('336','type','F5','64 €')]),
+("L’écart est de 64 euros par vente. Si vous vendez 50 tables dans l’année, il vous manque 3 200 euros de marge.",T,[('','ov','perte'),('L’écart','it',1),('64 euros','it',2),('Si vous','it',3)]),
+("Dernier point : la remise. Vous accordez 10 % sur la lampe. Le prix passe de 100 à 90 euros, mais le coût ne bouge pas. Votre marge tombe de 40 à 30 euros. Vous venez de perdre un quart de votre marge.",'4 · La remise',[('','ov','remise'),('Vous accordez','it',1),('90 euros','it',2),('Vous venez','it',3)]),
+("Cette semaine, prenez vos dix meilleures ventes. Calculez leur taux de marque. Et corrigez d’abord le produit qui a le taux le plus bas.",'À vous',[('','ov','action'),('prenez','it',1),('Calculez','it',2),('Et corrigez','it',3)]),
+("Pour aller plus loin, la formation Marges vous explique tout cela en 6 vidéos courtes, avec les supports. Le lien est sous la vidéo. Et vous, quel taux utilisez-vous aujourd’hui ? Dites-le en commentaire.",'',[('','ov','cta'),('la formation','it',1),('Le lien','it',2),('Et vous','it',3)]),
+]

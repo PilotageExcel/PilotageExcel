@@ -1,0 +1,24 @@
+from h import *
+ALL=[c+str(r) for c in 'BCDEF' for r in range(6,11)]
+META=dict(file='/tmp/yt/calc/budget.xlsx',tabs=['Budget'],pied='Exemple fictif · montants hors taxes',
+sheets={'Budget':dict(mr=10,mc=6,cw=[210,95,95,95,95,105],fm={'B7':'=B5*(1+B6)','B8':'=B7*50%','B10':'=B7-B8-B9'})},
+ov={'hook':L('Un budget, c’est quoi ?',('Ce n’est pas une prédiction','Personne ne connaît l’avenir'),('Ce n’est pas un dossier pour la banque','Il vous sert d’abord à vous'),('C’est un repère','Pour voir vite quand vous vous en éloignez')),
+'plan':L('Quatre étapes',('Repartir de l’an dernier','Vos vraies ventes'),('Choisir une progression','Raisonnable et expliquée'),('Ajouter les dépenses','Achats, puis charges fixes'),('Lire le résultat','Trimestre par trimestre')),
+'si':D('Et si les ventes n’augmentent pas ?',('Ventes + 5 %',V,[['Résultat de l’année','13 250 €',V]]),('Ventes stables',R,[['Résultat de l’année','9 000 €',R]])),
+'action':L('Pour garder un budget vivant',('Une ligne « réel » sous chaque ligne « prévu »',''),('Un rendez-vous par mois','Quinze minutes suffisent'),('Une correction par trimestre','Pas une par semaine')),
+'cta':CTA('Formation Budget','Construire et suivre son budget, en vidéos courtes','pilotageexcel.fr/formations','Faites-vous un budget chaque année ?')})
+A='1 · L’an dernier';B='2 · La progression';C='3 · Les dépenses';E='4 · Le résultat'
+S=[
+("Vous dirigez une petite entreprise, et vous n’avez jamais fait de budget, parce que vous ne pouvez pas prédire l’avenir ? Bonne nouvelle : ce n’est pas ce qu’on vous demande.",'',[('','ov','hook'),('vous n’avez','it',1),('Bonne nouvelle','it',2)]),
+("Un budget est un repère. Il vous dit, chaque trimestre, si vous êtes sur la bonne route. On va en construire un, avec un seul tableau Excel.",'',[('Un budget','it',3)]),
+("Quatre étapes : repartir de l’an dernier, choisir une progression, ajouter les dépenses, et lire le résultat.",'',[('','ov','plan'),('repartir','it',1),('choisir','it',2),('ajouter','it',3),('et lire','it',4)]),
+("Notre exemple est une boutique de vêtements fictive. Première ligne : les ventes de l’an dernier, par trimestre. 170 000 euros au total. On part de chiffres vrais, pas d’un rêve.",A,[('','ov',''),('','sheet','Budget'),('','cam','A1:F10'),('Première','hl','A5:F5'),('170 000','hl','F5:F5')]+[('','type',k,'') for k in ALL]),
+("Deuxième étape : la progression. La boutique vise 5 % de plus, car elle ouvre désormais le lundi. Une progression doit toujours avoir une raison. Les ventes prévues passent à 178 500 euros.",B,[('5 %','type','B6','5,0 %'),('5 %','type','C6','5,0 %'),('5 %','type','D6','5,0 %'),('5 %','type','E6','5,0 %'),('Les ventes','type','B7','37 800 €'),('Les ventes','type','C7','44 100 €'),('prévues','type','D7','39 900 €'),('prévues','type','E7','56 700 €'),('178 500','type','F7','178 500 €')]),
+("Troisième étape : les dépenses. D’abord les achats. Ici, un vêtement vendu 100 euros a coûté 50 euros. Les achats suivent donc les ventes : la moitié.",C,[('Les achats','type','B8','18 900 €'),('Les achats','type','C8','22 050 €'),('suivent','type','D8','19 950 €'),('suivent','type','E8','28 350 €'),('la moitié','type','F8','89 250 €')]),
+("Ensuite, les charges fixes. Loyer, salaires, assurance : 19 000 euros par trimestre, que la boutique soit pleine ou vide.",C,[('19 000','type','B9','19 000 €'),('19 000','type','C9','19 000 €'),('par trimestre','type','D9','19 000 €'),('par trimestre','type','E9','19 000 €'),('pleine','type','F9','76 000 €')]),
+("Quatrième étape : le résultat. 13 250 euros sur l’année. Mais regardez trimestre par trimestre. Le premier perd 100 euros. Le dernier en gagne 9 350.",E,[('13 250','type','F10','13 250 €'),('Mais regardez','type','C10','3 050 €'),('Mais regardez','type','D10','950 €'),('Le premier','type','B10','−100 €'),('9 350','type','E10','9 350 €')]),
+("C’est là que le budget devient utile. Vous savez dès aujourd’hui que le début d’année sera tendu, et que tout se joue avant Noël. Vous pouvez décaler un achat, ou préparer une opération commerciale.",E,[('le début','hl','B10:B10'),('et que tout','hl','E10:E10')]),
+("Posez-vous une dernière question. Et si les ventes n’augmentent pas ? On remplace 5 % par zéro. Le résultat descend à 9 000 euros. La boutique tient encore. C’est bon à savoir avant de signer une dépense.",'Et si ?',[('','ov','si'),('On remplace','it',1),('Le résultat','it',2)]),
+("Pour que ce budget reste vivant, ajoutez le réel sous le prévu. Prenez quinze minutes par mois pour comparer. Et corrigez une fois par trimestre, pas plus.",'À vous',[('','ov','action'),('ajoutez','it',1),('Prenez','it',2),('Et corrigez','it',3)]),
+("La formation Budget vous accompagne, étape par étape. Le lien est sous la vidéo. Et vous, faites-vous un budget chaque année ? Dites-le en commentaire.",'',fin(('La formation','Le lien','Et vous'))),
+]
