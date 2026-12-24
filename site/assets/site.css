@@ -55,3 +55,8 @@
 @media (max-width:860px){.demo-panel{grid-template-columns:1fr}.demo-item:first-child{grid-row:auto}}
 
 @media(max-width:600px){header nav.wrap{flex-wrap:wrap;gap:.35rem 1.15rem;padding-block:.6rem}header nav.wrap .brand{flex:1 1 auto;margin-right:auto}header nav.wrap::after{content:"";order:1;flex:0 0 100%;height:0}header nav.wrap>a:not(.brand){order:2;white-space:nowrap}}
+
+/* Bouton Rendez-vous du menu */
+header nav .nav-rdv{background:var(--teal);color:#fff;font-weight:700;padding:.55rem .95rem;border-radius:.5rem;white-space:nowrap}header nav .nav-rdv:hover{background:#075660}header nav a{white-space:nowrap}
+@media(max-width:900px){header nav.wrap{flex-wrap:wrap;gap:.4rem clamp(.6rem,3.2vw,1.6rem);padding-block:.65rem}header nav.wrap::after{content:"";order:1;flex:0 0 100%;height:0}header nav.wrap>a:not(.brand){order:2}header nav.wrap>a.nav-rdv:not(.brand){order:0}}
+@media(max-width:540px){header nav.wrap{gap:.4rem .6rem}header nav .mark{display:none}header nav .brand{font-size:1.12rem}header nav .nav-rdv,header nav .cart-toggle{padding:.4rem .6rem;font-size:.86rem}}
