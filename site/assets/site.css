@@ -53,3 +53,5 @@
 .compare tr.for-who td{font-size:.92em;color:#33424e}
 .pack-demo{margin:40px auto}
 @media (max-width:860px){.demo-panel{grid-template-columns:1fr}.demo-item:first-child{grid-row:auto}}
+
+@media(max-width:600px){header nav.wrap{flex-wrap:wrap;gap:.35rem 1.15rem;padding-block:.6rem}header nav.wrap .brand{flex:1 1 auto;margin-right:auto}header nav.wrap::after{content:"";order:1;flex:0 0 100%;height:0}header nav.wrap>a:not(.brand){order:2;white-space:nowrap}}
