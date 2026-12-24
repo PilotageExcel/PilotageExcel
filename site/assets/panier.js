@@ -1,8 +1,8 @@
 (() => {
   const products = {
-    MoIm9: ['Essentiel · Commerce', 19], PCx4D: ['Essentiel · Services', 19],
-    q1mj5: ['Performance · Commerce', 39], qklbp: ['Performance · Services', 39],
-    Maxhp: ['Entrepreneur Complet · Commerce', 69], OgCAe: ['Entrepreneur Complet · Services', 69],
+    MoIm9: ['Essentiel · Commerce', 149], PCx4D: ['Essentiel · Services', 149],
+    q1mj5: ['Performance · Commerce', 249], qklbp: ['Performance · Services', 249],
+    Maxhp: ['Entrepreneur Complet · Commerce', 349], OgCAe: ['Entrepreneur Complet · Services', 349],
   };
   const key = 'pilotageexcel-panier';
   let items = [];
@@ -37,7 +37,7 @@
       const row = document.createElement('div');
       row.className = 'cart-row';
       const text = document.createElement('span');
-      text.textContent = products[code][0] + ' · ' + euro.format(products[code][1] * 1.2) + ' TTC France';
+      text.textContent = products[code][0] + ' · ' + euro.format(products[code][1]) + ' TTC France';
       const remove = document.createElement('button');
       remove.className = 'cart-remove';
       remove.type = 'button';
@@ -51,7 +51,7 @@
       row.append(text, remove);
       list.append(row);
     }
-    dialog.querySelector('.cart-total').textContent = 'Total TTC France · ' + euro.format(items.reduce((sum, code) => sum + products[code][1] * 1.2, 0));
+    dialog.querySelector('.cart-total').textContent = 'Total TTC France · ' + euro.format(items.reduce((sum, code) => sum + products[code][1], 0));
     const query = new URLSearchParams();
     if (items.length === 1) query.set('link', items[0]);
     else for (const code of items) query.append('cart_links[]', code);
