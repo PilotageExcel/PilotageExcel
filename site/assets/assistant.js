@@ -1,4 +1,5 @@
-/* Assistant guidé PilotageExcel : boutons uniquement, aucune donnée collectée ni envoyée.
+/* Assistant guidé PilotageExcel. Les boutons ne collectent rien.
+   Le chat IA (Jotform) ne se charge que si le visiteur clique sur « Démarrer la discussion ».
    Les prix ci-dessous doivent rester identiques à ceux des pages packs. */
 (() => {
   if (document.getElementById('pa')) return;
@@ -20,6 +21,7 @@
     aide: ['Pouvez-vous m’aider à l’installer ?', `Oui. En une séance en visio, nous mettons vos chiffres dans le fichier avec vous. Elle coûte ${PRIX.installation} TTC.`, [['Voir l’installation', '/offres']]],
     gratuit: ['Que contient le pack Excel gratuit ?', 'Trois fichiers vierges : le prévisionnel de trésorerie, la marge par client et la marge par plat. Vous les recevez par e-mail.', [['Recevoir le pack gratuit', '/decouvrir/#formulaire']]]
   };
+  const IA = 'https://www.jotform.com/agent/01a2ae6ca73070008c24960cd6bfed64b360?embedMode=iframe&background=1&shadow=1';
   const st = document.createElement('style');
   st.textContent = `#pa,#pa *{box-sizing:border-box}#pa{position:fixed;right:16px;bottom:16px;z-index:30;font:16px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#122b3b}
 body:has(.measure-choice) #pa,body:has(#pa) dialog[open]~#pa{display:none}
@@ -33,11 +35,12 @@ body:has(.measure-choice) #pa,body:has(#pa) dialog[open]~#pa{display:none}
 #pa .m{background:#086956;border-color:#086956;color:#fff;text-align:center;font-weight:700}#pa .m:hover{background:#064f41}
 #pa .r{background:#edf6f1;border-radius:12px;padding:15px;margin:0 0 14px}#pa .r b{display:block;font-size:18px}#pa .r p:last-child{margin:0}
 #pa .n{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px}#pa .n button{border:0;background:none;color:#086956;font-weight:650;text-decoration:underline;padding:10px 0;min-height:44px}
-@media(max-width:540px){#pa{right:12px;bottom:12px}#pa-p{width:calc(100vw - 24px);max-width:none;max-height:min(560px,78dvh)}#pa-b{padding:11px 16px}}@media print{#pa{display:none}}`;
+#pa-p.ia{height:min(620px,calc(100dvh - 32px))}#pa-p.ia #pa-c{flex:1;padding:0;display:flex;flex-direction:column;overflow:hidden}#pa-p.ia #pa-q{font-size:15px;margin:0;padding:10px 16px 4px}#pa-p.ia iframe{flex:1;width:100%;min-height:0;border:0}#pa-p.ia .n{margin:0;padding:0 16px}#pa .s{font-size:14px;color:#4b6270}#pa .s a{color:#086956}
+@media(max-width:540px){#pa-p.ia{height:78dvh}#pa{right:12px;bottom:12px}#pa-p{width:calc(100vw - 24px);max-width:none;max-height:min(560px,78dvh)}#pa-b{padding:11px 16px}}@media print{#pa{display:none}}`;
   document.head.append(st);
   const box = document.createElement('div');
   box.id = 'pa';
-  box.innerHTML = `<button id="pa-b" type="button" aria-expanded="false" aria-controls="pa-p"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Trouver mon fichier</button><section id="pa-p" role="dialog" aria-label="Assistant PilotageExcel" hidden><div id="pa-h"><div><b>Assistant PilotageExcel</b><span>Réponses automatiques, en trois clics</span></div><button id="pa-x" type="button" aria-label="Fermer l’assistant">×</button></div><div id="pa-c"></div></section>`;
+  box.innerHTML = `<button id="pa-b" type="button" aria-expanded="false" aria-controls="pa-p"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16v12H10l-5 4v-4H4z"/></svg>Trouver mon fichier</button><section id="pa-p" role="dialog" aria-label="Assistant PilotageExcel" hidden><div id="pa-h"><div><b>Assistant PilotageExcel</b><span>Réponses automatiques</span></div><button id="pa-x" type="button" aria-label="Fermer l’assistant">×</button></div><div id="pa-c"></div></section>`;
   document.body.append(box);
   const $ = i => document.getElementById(i), c = $('pa-c');
   let qui, besoin, vu = false;
@@ -45,16 +48,18 @@ body:has(.measure-choice) #pa,body:has(#pa) dialog[open]~#pa{display:none}
   const o = (t, a, k = '') => `<button type="button" class="o ${k}" data-a="${a}">${t}</button>`;
   const l = (t, h, k = '') => `<a class="o ${k}" href="${h}" data-l="${t}">${t}</a>`;
   const nav = (...b) => `<div class="n">${b.map(([t, a]) => `<button type="button" data-a="${a}">${t}</button>`).join('')}</div>`;
-  const vue = (q, h) => { c.innerHTML = `<p id="pa-q" tabindex="-1">${q}</p>${h}`; c.scrollTop = 0; if (vu) $('pa-q').focus({ preventScroll: true }); };
+  const vue = (q, h) => { $('pa-p').classList.remove('ia'); c.innerHTML = `<p id="pa-q" tabindex="-1">${q}</p>${h}`; c.scrollTop = 0; if (vu) $('pa-q').focus({ preventScroll: true }); };
   const V = {
-    debut: () => { vue('Bonjour ! Vous dirigez…', o('Une agence (com, web, marketing)', 'q:agence') + o('Un restaurant ou une brasserie', 'q:restaurant') + o('Une autre entreprise de services', 'q:services') + o('Un commerce', 'q:commerce') + nav(['J’ai une question', 'faq'])); },
+    debut: () => { vue('Bonjour ! Vous dirigez…', o('Une agence (com, web, marketing)', 'q:agence') + o('Un restaurant ou une brasserie', 'q:restaurant') + o('Une autre entreprise de services', 'q:services') + o('Un commerce', 'q:commerce') + o('Poser ma question à l’IA', 'ia') + nav(['Questions fréquentes', 'faq'])); },
     besoin: () => vue('Que voulez-vous en premier ?', Object.entries(BESOIN).map(([k, b]) => o(b.t, 'b:' + k)).join('') + o('Mieux comprendre mes chiffres', 'former') + nav(['Retour', 'debut'], ['J’ai une question', 'faq'])),
     etape: () => vue('Comment voulez-vous commencer ?', o('Essayer gratuitement', 'essai') + o('Voir une démonstration', 'demo') + o('Acheter le bon pack', 'achat') + nav(['Retour', 'besoin'])),
     essai: () => { const f = BESOIN[besoin].cadeau || QUI[qui].fichier; vue('Commencez par le pack Excel gratuit', `<div class="r"><b>${f}</b><p>Ce fichier répond à votre besoin. Vous le recevez par e-mail, avec deux autres fichiers vierges.</p></div>` + l('Recevoir mon pack Excel gratuit', QUI[qui].gratuit, 'm') + o('Voir plutôt une démonstration', 'demo') + nav(['Retour', 'etape'], ['Recommencer', 'debut'])); },
     demo: () => vue('Voyez le fichier en direct', '<div class="r"><b>15 minutes, gratuit</b><p>En visio, du lundi au vendredi. Vous voyez un fichier rempli et vous posez vos questions.</p></div>' + l('Choisir mon créneau', '/rendez-vous', 'm') + o('Recevoir d’abord le pack gratuit', 'essai') + nav(['Retour', 'etape'], ['Recommencer', 'debut'])),
     achat: () => { const b = BESOIN[besoin]; vue(`Pour ${QUI[qui].nom}, je vous conseille`, `<div class="r"><b>Pack ${b.nom}, ${PRIX[b.pack]} TTC</b><p>${b.d}</p><p>Satisfait ou remboursé pendant 14 jours. Paiement unique.</p></div>` + l('Voir ce pack', `/${b.pack}-${QUI[qui].famille}`, 'm') + o('Voir une démonstration avant', 'demo') + nav(['Retour', 'etape'], ['J’ai une question', 'faq'])); },
     former: () => vue('Commencez par une formation courte', '<div class="r"><b>12 formations vidéo</b><p>Des modules d’environ 5 minutes, avec un cas chiffré à refaire dans Excel. Un module est offert.</p></div>' + l('Voir les formations', '/formations', 'm') + nav(['Retour', 'besoin'], ['Recommencer', 'debut'])),
-    faq: () => vue('Quelle est votre question ?', Object.entries(FAQ).map(([k, f]) => o(f[0], 'f:' + k)).join('') + l('Une autre question : nous écrire', '/contact') + nav(['Trouver mon fichier', 'debut']))
+    ia: () => vue('Discuter avec l’assistant IA', '<div class="r"><b>Une IA vous répond, pas une personne</b><p>Elle peut se tromper : vérifiez les prix sur la page des offres.</p></div><p class="s">La discussion passe par le service Jotform, qui l’enregistre. N’écrivez ni mot de passe, ni données bancaires. <a href="/mentions-legales">En savoir plus</a></p>' + o('Démarrer la discussion', 'chat', 'm') + nav(['Retour', 'debut'])),
+    chat: () => { suivi('assistant_ia'); vue('Posez votre question', `<iframe src="${IA}" title="Discussion avec l’assistant IA PilotageExcel"></iframe>` + nav(['Quitter la discussion', 'debut'])); $('pa-p').classList.add('ia'); },
+    faq: () => vue('Quelle est votre question ?', Object.entries(FAQ).map(([k, f]) => o(f[0], 'f:' + k)).join('') + o('Poser ma question à l’IA', 'ia') + l('Nous écrire', '/contact') + nav(['Trouver mon fichier', 'debut']))
   };
   function agir(a) {
     vu = true;
