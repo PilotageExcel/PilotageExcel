@@ -40,7 +40,7 @@ Adapter l'ordre si Search Console ou l'actualité montre une meilleure demande. 
 ## Règles
 - Une question précise par article, sans doublon avec un guide existant. 600 à 1 000 mots utiles, exemple chiffré recalculé par script, formules Excel en français, tableau.
 - Une couverture (1200 x 675) et deux schémas (1200 x 760) dessinés ici, couleurs du site. Aucun crédit Artlist. Aucun texte superposé.
-- Un lien vers un pack, un vers une formation, un vers le prévisionnel gratuit, 2 ou 3 guides liés. Prix relus dans le site.
+- Un lien vers un pack, un vers une formation, un vers le pack Excel gratuit, 2 ou 3 guides liés. Prix relus dans le site.
 - Exemples signalés comme fictifs. Aucun faux témoignage, aucun résultat client inventé, aucune promesse de gain.
 - Règle légale, fiscale ou sociale : vérifiée le jour même sur un site officiel, avec le lien. Sinon ne pas l'écrire.
 - Titre SEO de 65 caractères au plus, description de 130 à 155.

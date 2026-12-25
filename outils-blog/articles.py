@@ -13,7 +13,7 @@ K={'essentiel':('Essentiel','Pack_Essentiel_couverture','149 €'),'performance'
 def cards(pack,sect,pt,f,ft):
     a=K[pack];b=F[f];sl={'commerce':'Commerce','services':'Services'}[sect]
     return f'''<section class="offres"><h2>Pour aller plus loin</h2><div class="duo"><article><img src="/assets/blog/{a[1]}.webp" alt="Aperçu du pack Excel {a[0]}, avec des données fictives" width="800" height="600" loading="lazy" decoding="async"><div><p class="eyebrow">Pack Excel</p><h3>{a[0]} {sl}</h3><p>{pt}</p><p class="prix">{a[2]} TTC, paiement unique</p><a class="button" href="/{pack}-{sect}">Voir le pack</a></div></article><article class="form"><img src="/assets/formations/{b[1]}.webp" alt="" width="280" height="280" loading="lazy" decoding="async"><div><p class="eyebrow">Formation vidéo</p><h3>{b[0]}</h3><p>{ft}</p><p class="prix">{b[2]}, {b[3]} TTC</p><a class="button" href="/formations#{f}">Voir la formation</a></div></article></div></section>'''
-def gift(pour,t):return f'<aside class="note cadeau"><h2>Le prévisionnel de trésorerie est offert</h2><p>{t}</p><a class="button" href="/decouvrir/?pour={pour}&amp;utm_source=blog&amp;utm_medium=article">Recevoir le fichier gratuit</a></aside>'
+def gift(pour,t):return f'<aside class="note cadeau"><h2>Votre pack Excel gratuit</h2><p>{t}</p><a class="button" href="/decouvrir/?pour={pour}&amp;utm_source=blog&amp;utm_medium=article">Recevoir mon pack Excel gratuit</a></aside>'
 A=[];LIENS=()
 exec(open(sys.argv[1]).read())
 base=open(R+'blog-seuil-rentabilite-restaurant-excel.html').read()
