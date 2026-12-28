@@ -10,9 +10,9 @@ Adapter l'ordre si Search Console ou l'actualité montre une meilleure demande. 
 | 24/12/2026 | Taux de marge et taux de marque | performance-commerce | f02 | publié |
 | 24/12/2026 | Rotation des stocks | essentiel-commerce | f07 | publié |
 | 24/12/2026 | Embaucher : chiffre d'affaires à trouver | entrepreneur-services | f12 | publié |
-| 28/12/2026 | Calculer son BFR et ce qu'il immobilise | essentiel-services | f12 | à faire |
-| 28/12/2026 | Suivi des factures clients et relances (balance âgée) | essentiel-services | f09 | à faire |
-| 28/12/2026 | Fixer son taux journalier (TJM) en freelance | performance-services | f08 | à faire |
+| 28/12/2026 | Calculer son BFR et ce qu'il immobilise | essentiel-services | f12 | publié |
+| 28/12/2026 | Suivi des factures clients et relances (balance âgée) | essentiel-services | f09 | publié |
+| 28/12/2026 | Fixer son taux journalier (TJM) en freelance | performance-services | f08 | publié |
 | 04/01/2027 | Lire son compte de résultat quand on n'est pas comptable | performance-commerce | f03 | à faire |
 | 04/01/2027 | Charges fixes et charges variables : les classer | performance-services | f04 | à faire |
 | 04/01/2027 | Objectif de chiffre d'affaires mensuel et par jour | entrepreneur-commerce | f05 | à faire |
