@@ -31,6 +31,7 @@ Adapter l'ordre si Search Console ou l'actualité montre une meilleure demande. 
 | 08/02/2027 | Inventaire de stock sur Excel | essentiel-commerce | f07 | à faire |
 | 08/02/2027 | Trois scénarios de prévisionnel | entrepreneur-services | f12 | à faire |
 | 08/02/2027 | Marge de sécurité : jusqu'où les ventes peuvent baisser | performance-commerce | f04 | à faire |
+| 15/02/2027 | Tableau de bord de trésorerie : les chiffres à regarder chaque semaine (recherche vue dans Google) | essentiel-services | f09 | à faire |
 
 ## Méthode
 1. Copier un ancien lot : `lots/2026-12-24.py` (textes) et `lots/2026-12-24-images.py` (dessins). Y mettre DATE, DATE_FR, les articles, LIENS (anciens guides vers les nouveaux).
