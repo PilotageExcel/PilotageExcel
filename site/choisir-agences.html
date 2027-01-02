@@ -17,7 +17,7 @@ a{color:var(--vif);text-underline-offset:3px}img{display:block;width:100%;height
 .prix{font-size:1.75rem;font-weight:800;color:var(--vert);line-height:1.1}.prix small{font-size:.95rem;font-weight:500;color:var(--doux)}
 .btn{display:block;text-align:center;font-weight:750;font-size:1.08rem;text-decoration:none;border-radius:.7rem;padding:.95rem 1rem;margin-top:auto;background:var(--or);color:#14281f}.btn:hover{background:#f3d877}
 .libre .btn{background:transparent;color:#fff;border:2px solid #fff}.libre .btn:hover{background:#ffffff22}
-.fin{font-size:.875rem;color:var(--doux)}.libre .fin{color:#c9ded4}
+.prix s{color:#7a8a82;font-weight:500;font-size:.72em}.code{display:grid;grid-template-columns:1fr auto;gap:.15rem .8rem;align-items:center;border:2px dashed var(--vif);border-radius:.7rem;padding:.55rem .8rem;background:var(--clair)}.code span{font-size:.85rem;color:var(--doux)}.code b{grid-row:2;font-size:1.3rem;letter-spacing:.03em;color:var(--vert);user-select:all}.code button{grid-row:1/3;grid-column:2;border:0;border-radius:.55rem;background:var(--vif);color:#fff;font-weight:700;font-size:.9rem;padding:.75rem .8rem}.fin{font-size:.875rem;color:var(--doux)}.libre .fin{color:#c9ded4}
 .bloc{padding-block:clamp(2.2rem,6vw,4rem)}
 .duo{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(1.6rem,4vw,3rem);margin-top:1.6rem}
 .duo img{border:1px solid var(--trait);border-radius:.6rem}.duo h3{font-size:1.25rem;color:var(--vert);margin:1rem 0 .5rem}.duo ul{list-style:none;padding:0;margin:0}.duo li{position:relative;padding:.3rem 0 .3rem 1.7rem}.duo li:before{content:"✓";position:absolute;left:.1rem;color:var(--vif);font-weight:800}.duo .fin{margin-top:.4rem}
@@ -36,7 +36,7 @@ button{font:inherit;cursor:pointer}.measure-choice{position:fixed;right:10px;bot
 <h1>Diriger une agence, c’est votre métier. Lire ses chiffres, ça s’outille.</h1>
 <p class="intro">Trésorerie, marges, résultat : choisissez par où commencer.</p>
 <div class="choix">
-<article class="carte"><h2>Je veux investir dans le pilotage de mon agence</h2><p class="prix">149 € TTC <small>en une seule fois</small></p><p>Le Pack Essentiel : votre résultat et votre trésorerie, chaque semaine, dans un fichier Excel prêt à remplir.</p><a class="btn" data-event="choix_investir" data-item="PCx4D" href="https://boutique.pilotageexcel.fr/b/PCx4D">Oui, je passe à l’action</a><p class="fin">Sans abonnement. Remboursé sous 14 jours si cela ne vous va pas.</p></article>
+<article class="carte"><h2>Je veux investir dans le pilotage de mon agence</h2><p class="prix"><s>149 €</s> 134,10 € TTC</p><p>Le Pack Essentiel : votre résultat et votre trésorerie dans un fichier Excel prêt à remplir.</p><div class="code"><span>−10 %, 100 premiers</span><b id="code">PREMIERS100</b><button type="button" data-copie>Copier le code</button></div><a class="btn" data-event="choix_investir" data-item="PCx4D" href="https://payhip.com/buy?link=PCx4D">Oui, je passe à l’action</a><p class="fin">Code à coller au paiement. Sans abonnement, satisfait ou remboursé 14 jours.</p></article>
 <article class="carte libre"><h2>Je ne veux pas investir pour l’instant <span>(ressources gratuites)</span></h2><p>Trois fichiers Excel, dont la marge par client, pour faire vos premiers pas seul.</p><a class="btn" data-event="choix_gratuit" href="https://91b73bfd.sibforms.com/v2/serve/MUIFALM5Ua-gzMXqSaNpDm-PS9Ye01dWZ9plzrbrJwahmRSwPu_p3vkjgyfYT5FOjgo_Iy6da834OuyykA5KfFAWFEBwseWYgkUyPwQYGdtQc6yBEo7SRMNv51Uxnkkj0knud_jEPLW5tAUhCp2G8YTpud31SW7mkWWgZ3mHmzWn7-8ZT07qR-HBhOm-t07BOEM1Bjd5rnk6Y6u7sA==">Je commence gratuitement</a><p class="fin">Votre prénom et votre e-mail suffisent.</p></article>
 </div></div></section>
 
@@ -51,12 +51,16 @@ button{font:inherit;cursor:pointer}.measure-choice{position:fixed;right:10px;bot
 
 <section class="in faq" style="padding-bottom:clamp(2.2rem,6vw,4rem)"><h2>Avant de choisir</h2>
 <details><summary>Puis-je commencer gratuitement et investir plus tard ?</summary><p>Oui. Les fichiers gratuits restent à vous, et vous passez au pack quand vous le souhaitez.</p></details>
-<details><summary>Pourquoi la page d’achat affiche-t-elle 124,17 € ?</summary><p>C’est le prix hors taxes. La TVA s’ajoute au moment de payer : 149 € TTC en France.</p></details>
-<details><summary>J’ai un code de réduction. Où le mettre ?</summary><p>Au moment de payer. Le code PREMIERS100 donne 10 % de réduction aux 100 premiers clients, soit 134,10 € TTC.</p></details>
+<details open><summary>Où coller le code PREMIERS100 ?</summary><p>Sur la page de paiement, touchez « Ajouter un bon de réduction ». Collez le code, puis touchez « Appliquer ». Le total passe de 149 € à 134,10 € TTC.</p></details>
+<details><summary>La page de paiement affiche 124,17 €. Est-ce normal ?</summary><p>Oui, c’est le prix hors taxes. Choisissez votre pays : pour la France, la TVA s’ajoute et le total est de 149 € TTC, ou 134,10 € avec le code.</p></details>
 <details><summary>De quoi ai-je besoin ?</summary><p>De Microsoft Excel. Les formules sont déjà en place. Google Sheets et LibreOffice ne sont pas garantis.</p></details>
 <details><summary>Que faites-vous de mon adresse e-mail ?</summary><p>Si vous choisissez les ressources gratuites, vous recevez les 3 fichiers, puis des conseils et des offres de PilotageExcel. Vous pouvez vous désinscrire à tout moment. <a href="/mentions-legales#donnees">Vos données en détail</a></p></details></section>
 
-<section class="rappel"><div class="in"><h2>Par où commencez-vous ?</h2><a class="btn" data-event="choix_investir" data-item="PCx4D" href="https://boutique.pilotageexcel.fr/b/PCx4D">Oui, je passe à l’action</a><div class="libre" style="display:grid"><a class="btn" data-event="choix_gratuit" href="https://91b73bfd.sibforms.com/v2/serve/MUIFALM5Ua-gzMXqSaNpDm-PS9Ye01dWZ9plzrbrJwahmRSwPu_p3vkjgyfYT5FOjgo_Iy6da834OuyykA5KfFAWFEBwseWYgkUyPwQYGdtQc6yBEo7SRMNv51Uxnkkj0knud_jEPLW5tAUhCp2G8YTpud31SW7mkWWgZ3mHmzWn7-8ZT07qR-HBhOm-t07BOEM1Bjd5rnk6Y6u7sA==">Je commence gratuitement</a></div></div></section>
+<section class="rappel"><div class="in"><h2>Par où commencez-vous ?</h2><a class="btn" data-event="choix_investir" data-item="PCx4D" href="https://payhip.com/buy?link=PCx4D">Oui, je passe à l’action</a><div class="libre" style="display:grid"><a class="btn" data-event="choix_gratuit" href="https://91b73bfd.sibforms.com/v2/serve/MUIFALM5Ua-gzMXqSaNpDm-PS9Ye01dWZ9plzrbrJwahmRSwPu_p3vkjgyfYT5FOjgo_Iy6da834OuyykA5KfFAWFEBwseWYgkUyPwQYGdtQc6yBEo7SRMNv51Uxnkkj0knud_jEPLW5tAUhCp2G8YTpud31SW7mkWWgZ3mHmzWn7-8ZT07qR-HBhOm-t07BOEM1Bjd5rnk6Y6u7sA==">Je commence gratuitement</a></div></div></section>
 </main>
 <footer><div class="wrap"><strong>PilotageExcel</strong><a href="/contact">Nous contacter</a><a href="/mentions-legales">Mentions légales</a></div></footer>
-</body></html>
+<script>
+document.querySelectorAll('[data-copie]').forEach(function(b){b.addEventListener('click',function(){
+var c=document.getElementById('code'),ok=function(){b.textContent='Code copié'},non=function(){var r=document.createRange();r.selectNodeContents(c);var s=getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy')?ok():b.textContent='Code sélectionné'}catch(e){b.textContent='Code sélectionné'}};
+navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText('PREMIERS100').then(ok,non):non()})});
+</script></body></html>
