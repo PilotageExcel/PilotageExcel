@@ -1,0 +1,10 @@
+/* Réglages publics : la clé ci-dessous est faite pour être visible. */
+const API='https://qylljocllkdzhmcuyirj.supabase.co/rest/v1/rpc/',PUB='sb_publishable_7ZjVp8CZBIttxAorIkdo2A_vuUQT2oR',CLE='axis-7f3c91d2e8',$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],esc=s=>String(s==null?'':s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),Q=new URLSearchParams(location.search);
+/* Code d'essai du cabinet, gardé le temps de la visite */
+let ESSAI='';try{ESSAI=Q.get('essai')||sessionStorage.getItem('essai')||'';if(ESSAI)sessionStorage.setItem('essai',ESSAI)}catch(e){ESSAI=Q.get('essai')||''}
+const appel=(f,b)=>fetch(API+f,{method:'POST',headers:{'Content-Type':'application/json',apikey:PUB},body:JSON.stringify(b)}).then(async r=>{if(!r.ok)throw Error('reseau');const x=await r.json();if(x&&x.erreur)throw Error(x.erreur);return x});
+const serveur=(f,b)=>fetch('api/'+f+'.php',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(b)}).then(r=>r.ok?r.json():{ok:false}).catch(()=>({ok:false}));
+const ERR={reseau:'La connexion a échoué. Vérifiez votre réseau, puis réessayez.',contact:'Vérifiez votre nom, votre entreprise et votre adresse e-mail.',accord:'Cochez la case d’accord pour continuer.',creneau:'Ce créneau vient d’être pris. Choisissez-en un autre.',deja:'Vous avez déjà deux rendez-vous à venir. Annulez-en un pour en prendre un autre.',nombre:'Vous avez fait beaucoup de demandes aujourd’hui. Réessayez demain, ou écrivez-nous.',ferme:'Le cabinet n’a pas encore ouvert les demandes en ligne. Écrivez-nous depuis la page Contact.',motif:'Choisissez le motif du rendez-vous.',reponses:'Il manque une réponse. Revenez en arrière pour vérifier.'};
+function erreur(e,x){const z=$(e);z.hidden=false;z.textContent=ERR[x&&x.message]||'Cela n’a pas marché. Réessayez, ou écrivez à contact@axiskibram.fr.';z.focus&&z.scrollIntoView({block:'center'})}
+const etat=appel('rdv_creneaux',{cle:CLE,essai:ESSAI}).catch(()=>null);
+etat.then(r=>{if(r&&r.ouvert&&!ESSAI)document.documentElement.classList.add('ouvert')});

@@ -1,0 +1,8 @@
+<?php
+/* Sert les pages du site. Quand le cabinet est ouvert dans l'application, retire « bientôt » et laisse Google lire le site. */
+$p = preg_replace('/[^a-z-]/', '', $_GET['p'] ?? 'index') ?: 'index'; $f = __DIR__ . "/$p.html"; if (!is_file($f)) { http_response_code(404); $f = __DIR__ . '/index.html'; }
+$c = sys_get_temp_dir() . '/axis-ouvert.txt'; $o = is_file($c) && filemtime($c) > time() - 120 ? file_get_contents($c) : null;
+if ($o === null) { $r = @file_get_contents((getenv('AXIS_BASE') ?: 'https://qylljocllkdzhmcuyirj.supabase.co') . '/rest/v1/rpc/vitrine_ouverte', false, stream_context_create(['http' => ['method' => 'POST', 'timeout' => 3, 'header' => "Content-Type: application/json\r\napikey: sb_publishable_7ZjVp8CZBIttxAorIkdo2A_vuUQT2oR\r\n", 'content' => '{"cle":"axis-7f3c91d2e8"}']])); if ($r === 'true' || $r === 'false') { $o = $r === 'true' ? '1' : '0'; @file_put_contents($c, $o); } else $o = is_file($c) ? file_get_contents($c) : '0'; }
+header('Content-Type: text/html; charset=utf-8'); header('Cache-Control: no-cache'); header('X-Content-Type-Options: nosniff'); header('X-Frame-Options: DENY'); header('Referrer-Policy: strict-origin-when-cross-origin');
+header("Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://qylljocllkdzhmcuyirj.supabase.co; base-uri 'none'; form-action 'self'; frame-ancestors 'none'");
+$s = file_get_contents($f); if ($o === '1') $s = str_replace(['<html lang="fr">', '<meta name="robots" content="noindex">'], ['<html lang="fr" class="ouvert">', ''], $s); else header('X-Robots-Tag: noindex'); echo $s;

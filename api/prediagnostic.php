@@ -1,0 +1,6 @@
+<?php require __DIR__ . '/_outils.php';
+$x = recu(); $r = base('prediagnostic_prevenir', ['i' => numero($x['id'] ?? '')]); if (empty($r['ok'])) fin(['ok' => false]);
+$c = $r['contact']; $me = $r['metier'] === 'R' ? 'restaurant' : 'services';
+courriel(CABINET, 'Nouveau pré-diagnostic : ' . ligne($c['entreprise']), '<p><b>' . h($c['entreprise']) . '</b> vient de remplir son pré-diagnostic (' . $me . ').</p><p>' . h($c['nom']) . '<br>' . h($c['mail']) . ($c['tel'] ? '<br>' . h($c['tel']) : '') . '</p><p>Ses résultats sont dans votre espace cabinet, onglet Pré-diagnostics. Il ne les a pas vus.</p>' . bouton('Ouvrir l’application', 'https://pilotageexcel.fr/application'), $c['mail']);
+$ok = courriel($c['mail'], 'Votre pré-diagnostic : réservez votre restitution', '<p>Bonjour ' . h($c['nom']) . ',</p><p>Merci, nous avons bien reçu les réponses de <b>' . h($c['entreprise']) . '</b>. Nous les étudions avant de vous voir.</p><p>Il reste à choisir le moment de votre restitution : un rendez-vous en visio, gratuit, pour vous présenter vos résultats et répondre à vos questions.</p>' . bouton('Réserver mon créneau', SITE . 'rendez-vous.html?motif=prediag') . '<p>À bientôt,<br>Maliki Abdermane<br>' . NOM . '</p>');
+fin(['ok' => $ok]);

@@ -1,0 +1,6 @@
+<?php require __DIR__ . '/_outils.php';
+$x = recu(); $t = fn($k, $n) => mb_substr(trim((string) (is_string($x[$k] ?? null) ? $x[$k] : '')), 0, $n); if ($t('site', 50) !== '' || (int) ($x['duree'] ?? 0) < 2500) fin(['ok' => true]);
+$nom = ligne($t('nom', 120)); $mail = $t('mail', 120); $me = $t('message', 4000); if ($nom === '' || $me === '' || !filter_var($mail, FILTER_VALIDATE_EMAIL)) fin(['ok' => false]);
+/* Quatre messages par heure et par visiteur, quarante au total */
+$d = sys_get_temp_dir() . '/axis-contact.json'; $h = fopen($d, 'c+'); if ($h) { flock($h, LOCK_EX); $L = array_filter(json_decode(stream_get_contents($h) ?: '[]', true) ?: [], fn($z) => $z[0] > time() - 3600); $ip = md5(($_SERVER['REMOTE_ADDR'] ?? '') . date('Ymd')); if (count($L) >= 40 || count(array_filter($L, fn($z) => $z[1] === $ip)) >= 4) { fclose($h); fin(['ok' => false, 'trop' => true]); } $L[] = [time(), $ip]; ftruncate($h, 0); rewind($h); fwrite($h, json_encode(array_values($L))); fclose($h); }
+fin(['ok' => courriel(CABINET, 'Message du site : ' . $nom, '<p><b>' . h($nom) . '</b>' . ($t('entreprise', 120) ? ', ' . h($t('entreprise', 120)) : '') . '<br>' . h($mail) . ($t('tel', 40) ? '<br>' . h($t('tel', 40)) : '') . '</p><p>' . nl2br(h($me)) . '</p><p style="color:#52607a">Répondez à cet e-mail : votre réponse ira directement à cette personne.</p>', $mail)]);
